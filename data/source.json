@@ -1,0 +1,475 @@
+[
+  {
+    "kind": "source",
+    "id": "src-0",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "InPost",
+      "url": "https://inpost.pl/aktualnosci",
+      "note": "Komunikaty operatora o sieci, usługach i warunkach nadań."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-1",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "Allegro",
+      "url": "https://help.allegro.com/pl/sell",
+      "note": "Zmiany dla sprzedających i informacje o metodach dostawy."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-2",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "WooCommerce",
+      "url": "https://developer.woocommerce.com/changelog/",
+      "note": "Oficjalne informacje o wydaniach platformy."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-3",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "Base",
+      "url": "https://base.com/pl-PL/blog/spis-aktualizacji-pazdziernik-2026/",
+      "note": "Zmiany w integracjach, obsłudze zamówień i zwrotów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-4",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "PrestaShop",
+      "url": "https://build.prestashop-project.org/news/",
+      "note": "Nowe wersje oprogramowania i komunikaty zespołu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-5",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "title": "DPD",
+      "url": "https://www.dpd.com/pl/pl/2026/09/29/tryb-pracy-dpd-polska-w-iv-kwartale-2026/",
+      "note": "Komunikaty operacyjne DPD Polska."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-scayle",
+    "version": 1,
+    "at": "2026-11-27T15:33:49.625Z",
+    "data": {
+      "title": "SCAYLE",
+      "url": "https://scayle.dev/release-notes",
+      "note": "Platforma sklepowa. Wersje testowe i produkcyjne procesu zakupowego, mapy i punkty odbioru."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-shiphero",
+    "version": 1,
+    "at": "2026-11-27T15:33:55.631Z",
+    "data": {
+      "title": "ShipHero",
+      "url": "https://developer.shiphero.com/changelog/",
+      "note": "Realizacja zamówień. Zmiany interfejsu dla integratorów, przesyłki i etykiety."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-easysales",
+    "version": 1,
+    "at": "2026-11-27T15:34:09.508Z",
+    "data": {
+      "title": "easySales",
+      "url": "https://easy-sales.com/pl/changelog",
+      "note": "Integrator sprzedaży. Pakowanie, rozmiary paczek, etykiety i zwroty."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-shipmondo",
+    "version": 1,
+    "at": "2026-11-27T15:34:13.633Z",
+    "data": {
+      "title": "Shipmondo",
+      "url": "https://shipmondo.com/product-news/new-carrier-matkahuolto-now-available-in-shipmondo/",
+      "note": "Platforma wysyłkowa. Komunikaty produktowe o przewoźnikach, punktach i zwrotach."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-fynd",
+    "version": 1,
+    "at": "2026-11-27T15:34:17.941Z",
+    "data": {
+      "title": "Fynd",
+      "url": "https://www.fynd.com/blog/fynd-partners-with-nshift-to-bring-carrier-choice-to-uk-retailers",
+      "note": "Platforma handlowa. Oficjalne ogłoszenia o partnerstwach i obsłudze dostaw."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-walmart-marketplace",
+    "version": 1,
+    "at": "2026-11-27T15:34:22.016Z",
+    "data": {
+      "title": "Walmart Marketplace",
+      "url": "https://marketplacelearn.walmart.com/releasenotes/ship-with-walmart-now-available-in-sellercloud",
+      "note": "Marketplace. Wydania funkcji realizacji wysyłek przez sprzedawców."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-bagisto",
+    "version": 1,
+    "at": "2026-11-27T15:34:26.178Z",
+    "data": {
+      "title": "Bagisto",
+      "url": "https://bagisto.com/en/releases/",
+      "note": "Platforma sklepowa. Oficjalne informacje o wydaniach i poprawkach wysyłek."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-oncommerce",
+    "version": 1,
+    "at": "2026-11-27T15:34:30.142Z",
+    "data": {
+      "title": "OnCommerce",
+      "url": "https://www.oncommerce.com/no/news/onbuy-and-octopia-expand-partnership/",
+      "note": "Marketplace. Komunikaty właściciela o sieci OnBuy, easyShop i Comet."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-envia",
+    "version": 1,
+    "at": "2026-11-27T15:34:35.182Z",
+    "data": {
+      "title": "Envia.com",
+      "url": "https://envia.com/en-GB/features/boton-solicitar-servicio",
+      "note": "Platforma wysyłkowa. Informacje o aktywacji przewoźników, tworzeniu etykiet i wycenach."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-sellasist",
+    "version": 1,
+    "at": "2026-11-27T15:34:38.905Z",
+    "data": {
+      "title": "Sellasist",
+      "url": "https://api.sellasist.pl/changelog/",
+      "note": "Polski integrator i system obsługi zamówień. Zmiany w interfejsie integracyjnym."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-sote",
+    "version": 1,
+    "at": "2026-11-27T15:34:43.121Z",
+    "data": {
+      "title": "SOTESHOP",
+      "url": "https://www.sote.pl/changelog",
+      "note": "Polska platforma sklepowa. Zmiany dostępne w panelu aktualizacji."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-shopware",
+    "version": 1,
+    "at": "2026-11-27T15:34:47.252Z",
+    "data": {
+      "title": "Shopware",
+      "url": "https://www.shopware.com/en/changelog/",
+      "note": "Platforma sklepowa. Dziennik zmian produktu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-wix",
+    "version": 1,
+    "at": "2026-11-27T15:34:50.924Z",
+    "data": {
+      "title": "Wix",
+      "url": "https://dev.wix.com/docs/changelog/",
+      "note": "Platforma sklepowa. Aktualizacje dla deweloperów, także sklepów i zamówień."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-shopwired",
+    "version": 1,
+    "at": "2026-11-27T15:34:54.393Z",
+    "data": {
+      "title": "ShopWired",
+      "url": "https://help.shopwired.io/changelog",
+      "note": "Platforma sklepowa. Wydania i zmiany funkcji dla sprzedawców."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-cscart",
+    "version": 1,
+    "at": "2026-11-27T15:34:58.009Z",
+    "data": {
+      "title": "CS-Cart",
+      "url": "https://www.cs-cart.com/updates",
+      "note": "Platforma sklepowa i marketplace. Oficjalne informacje o wydaniach."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-vtex",
+    "version": 1,
+    "at": "2026-11-27T15:35:02.412Z",
+    "data": {
+      "title": "VTEX",
+      "url": "https://www.vtex.com/en-us/products/whats-new/",
+      "note": "Platforma sklepowa. Zmiany funkcji dla sklepów i operatorów marketplace."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-depop",
+    "version": 1,
+    "at": "2026-11-27T15:35:06.972Z",
+    "data": {
+      "title": "Depop",
+      "url": "https://partnerapi.depop.com/api-docs/changelog/",
+      "note": "Marketplace. Aktualizacje integracji dla sprzedawców."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-yahoo-shopping",
+    "version": 1,
+    "at": "2026-11-27T15:35:11.223Z",
+    "data": {
+      "title": "Yahoo! Shopping Japonia",
+      "url": "https://developer.yahoo.co.jp/changelog/shopping.html",
+      "note": "Marketplace. Oficjalne aktualizacje interfejsów integracyjnych dla sprzedawców na rynku japońskim."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-rithum",
+    "version": 1,
+    "at": "2026-11-27T15:35:18.097Z",
+    "data": {
+      "title": "Rithum",
+      "url": "https://www.rithum.com/product-updates/",
+      "note": "Integrator marketplace. Oficjalne wydania i zmiany produktów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-litcommerce",
+    "version": 1,
+    "at": "2026-11-27T15:35:23.531Z",
+    "data": {
+      "title": "LitCommerce",
+      "url": "https://litcommerce.com/product-updates/",
+      "note": "Integrator kanałów sprzedaży. Oficjalne aktualizacje produktu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-sendcloud",
+    "version": 1,
+    "at": "2026-11-27T15:35:27.390Z",
+    "data": {
+      "title": "Sendcloud",
+      "url": "https://releaselog.sendcloud.com/changelog",
+      "note": "Platforma wysyłkowa. Aktualizacje przewoźników i metod dostawy."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-easypost",
+    "version": 1,
+    "at": "2026-11-27T15:35:30.998Z",
+    "data": {
+      "title": "EasyPost",
+      "url": "https://docs.easypost.com/releases",
+      "note": "Platforma integracji wysyłek. Zmiany produktów i dokumentacji."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-parcellab",
+    "version": 1,
+    "at": "2026-11-27T15:35:34.809Z",
+    "data": {
+      "title": "parcelLab",
+      "url": "https://parcellab.com/whats-new/",
+      "note": "System obsługi przesyłek po nadaniu. Aktualizacje produktu i komunikacji z odbiorcą."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-comarch-orlen",
+    "version": 1,
+    "at": "2026-11-27T15:35:39.122Z",
+    "data": {
+      "title": "Comarch e-Sklep",
+      "url": "https://pomoc.comarchesklep.pl/artykul/jak-zintegrowac-orlen-paczka-z-comarch-e-sklep/",
+      "note": "Polska platforma sklepowa. Instrukcja aktywowania metody ORLEN Paczka i zakres możliwości."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-selmo",
+    "version": 1,
+    "at": "2026-11-27T15:35:46.833Z",
+    "data": {
+      "title": "Selmo",
+      "url": "https://pomoc.selmo.io/pl/articles/11776323-jak-dziala-selmo-paczka-wysylaj-paczki-bez-umowy",
+      "note": "Platforma sprzedażowa. Zakres usługi Selmo Paczka, dostępne metody i sposób nadawania."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-apilo",
+    "version": 1,
+    "at": "2026-11-27T15:35:51.247Z",
+    "data": {
+      "title": "Apilo",
+      "url": "https://apilo.com/pl/help/orlen-paczka/",
+      "note": "Polski integrator. Dokumentacja konfiguracji ORLEN Paczki."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-octopia",
+    "version": 1,
+    "at": "2026-11-27T15:35:55.209Z",
+    "data": {
+      "title": "Octopia integracje",
+      "url": "https://developer.octopia-io.net/changelog/newsletter/newsletter-november-2026/",
+      "note": "Integrator marketplace. Biuletyny zmian platformy i dokumentacja integracyjna."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-shopify",
+    "version": 1,
+    "at": "2026-11-27T15:35:59.659Z",
+    "data": {
+      "title": "Shopify",
+      "url": "https://shopify.dev/changelog/posts/carrier-services-will-no-longer-be-automatically-added-to-the-default-shipping-profile",
+      "note": "Platforma sklepowa. Oficjalny dziennik zmian dla deweloperów, w tym metod wysyłki."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-gapli",
+    "version": 1,
+    "at": "2026-11-30T17:37:09.036Z",
+    "data": {
+      "title": "GAPLI",
+      "url": "https://gapli.com/aktualizacje",
+      "note": "Polska platforma handlowa. Dziennik wersji z datami, w tym nadawanie paczek, dokumenty hurtowni i wycena dostaw."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-idosell",
+    "version": 1,
+    "at": "2026-11-30T17:37:12.632Z",
+    "data": {
+      "title": "IdoSell",
+      "url": "https://www.idosell.com/pl/blog",
+      "note": "Oficjalne zmiany produktowe. Przy każdym wpisie sprawdzać datę, zasięg oraz wybór punktu i dostępność danych w zamówieniu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-fedex-austria",
+    "version": 1,
+    "at": "2026-11-30T17:37:16.391Z",
+    "data": {
+      "title": "FedEx Austria",
+      "url": "https://www.fedex.com/de-at/service-news.html",
+      "note": "Komunikaty FedEx o ostatnim etapie doręczenia i zmianach dla przesyłek międzynarodowych w Austrii."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-ebay-fulfillment",
+    "version": 1,
+    "at": "2026-11-30T17:37:19.514Z",
+    "data": {
+      "title": "eBay – obsługa wysyłek",
+      "url": "https://developer.ebay.com/develop/api/fulfillment-api/release-notes",
+      "note": "Datowane zmiany interfejsu zamówień i wysyłek. Weryfikować wersję oraz rynek."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-extensiv",
+    "version": 1,
+    "at": "2026-11-30T17:37:22.802Z",
+    "data": {
+      "title": "Extensiv",
+      "url": "https://help.extensiv.com/en_US/2026/extensiv-2026-q4-release-notes",
+      "note": "Zmiany systemu do obsługi zamówień i wysyłki. Strona obejmuje czwarty kwartał 2026."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-xentral",
+    "version": 1,
+    "at": "2026-11-30T17:37:26.660Z",
+    "data": {
+      "title": "Xentral",
+      "url": "https://help.xentral.biz/de/articles/819973-release-notes-alle-versionen-in-2026",
+      "note": "Oficjalne wydania z 2026 roku. Weryfikować datę wersji, integracje przewoźników, wydruk i zamówienia."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-pitneybowes-shipping360",
+    "version": 1,
+    "at": "2026-11-30T17:37:30.080Z",
+    "data": {
+      "title": "Pitney Bowes – Shipping 360",
+      "url": "https://docs.shipping360.pitneybowes.com/docs/releases",
+      "note": "Oficjalny dziennik zmian interfejsów wysyłkowych Shipping 360."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-eshop-rychle",
+    "version": 1,
+    "at": "2026-11-30T17:37:33.161Z",
+    "data": {
+      "title": "Eshop-rychle",
+      "url": "https://www.eshop-rychle.cz/changelog",
+      "note": "Czeski dziennik zmian platformy. Monitorować wysyłki, wybór punktu i połączenia z przewoźnikami."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "source-royal-mail-incidents",
+    "version": 1,
+    "at": "2026-11-30T17:37:36.620Z",
+    "data": {
+      "title": "Royal Mail – przesyłki międzynarodowe",
+      "url": "https://www.royalmail.com/international-incident-bulletin",
+      "note": "Osobno sprawdzać aktualizację każdego kraju. Data na górze całego biuletynu nie ustala daty konkretnego zdarzenia."
+    }
+  }
+]

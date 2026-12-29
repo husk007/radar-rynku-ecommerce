@@ -1,0 +1,193 @@
+[
+  {
+    "kind": "review",
+    "id": "radar-okres-2026-11-27",
+    "version": 1,
+    "at": "2026-11-27T15:36:20.434Z",
+    "data": {
+      "title": "Monitoring rynku e-commerce · 23–27 listopada 2026",
+      "week": "2026-11-23",
+      "completed": "2026-11-27",
+      "area": "Oba obszary",
+      "summary": "Najkrócej\nW okresie od 23 listopada 2026, godz. 07:59:52, do 27 listopada 2026, godz. 16:22:37 (Europe/Warsaw) przegląd objął 15 tematów. Dodano 9 obserwacji, uzupełniono 2 wpisy Allegro i podłączono 4 wcześniejsze wpisy do wspólnego zestawienia. Dwie sprawy wymagają bieżącej uwagi w opisanych scenariuszach, trzy można zaplanować, a dziesięć pozostaje do obserwacji. Ryzyko blokady zapisu etykiety dotyczy integracji przekazujących nieprawidłowy adres pliku do ShipHero.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki. Wniosek dotyczy sprawdzonych komunikatów. Udokumentowana konfiguracja w Apilo, Selmo i Comarch e-Sklep oraz wcześniejsza publikacja dotycząca Shoper nie świadczą o wdrożeniu w dniach tego przeglądu.\n\nPlatformy, marketplace’y i integratorzy\n• Allegro wyjaśniło, jak wybiera widoczną w ofercie metodę dostawy i jej cenę, oraz wskazało sprzedawcom gabarytów możliwe zastępstwa za dotychczasową metodę SUUS.\n• ShipHero zaostrzył sprawdzanie odsyłaczy do etykiet. Bagisto 2.5.2 odblokowuje wysyłkę fizycznych produktów bez prowadzonej ewidencji stanów. easySales umożliwił podanie rzeczywistej wagi i wymiarów nietypowej paczki przy pakowaniu.\n• SCAYLE zapowiedziało ponowny wybór punktu w koszyku. Fynd ogłosił współpracę z nShift dla sklepów w Wielkiej Brytanii. Walmart umożliwia zakup etykiety w Sellercloud, a Envia.com odróżnia wycenę od aktywnej usługi nadania.\n• OnBuy i Octopia rozszerzają kanały dostępne zakwalifikowanym sprzedawcom. Obsługa konkretnego kraju nadania wymaga osobnego potwierdzenia.\n\nLogistyka e-commerce — Polska i Europa\n• Polska, InPost. Niedzielne odbiory w sezonie przedświątecznym ruszają 28 listopada. Od 3 grudnia zmieni się przypisanie wybranych kodów pocztowych do stref nadań. Osobny komunikat z 24 listopada objaśnia już wcześniej ogłoszone stałe przekierowanie kwalifikujących się paczek do automatu.\n• Polska, Arvato. Publikacja z 23 listopada opisuje obsługę zamówień i zwrotów One Fulfillment by Allegro w Dąbrówce. Pierwsze zamówienia wysłano 30 września.\n• Finlandia, Shipmondo i Matkahuolto. Przesyłki na własnej umowie można nadać kodem, a odbiorca może skorzystać m.in. z punktu lub automatu.\n\nZakres kontroli\nWykaz startowy obejmuje 104 platformy sklepowe, 129 marketplace’ów i kanałów sprzedaży oraz 128 integratorów i systemów obsługi zamówień lub wysyłek. Porównano wyniki wyszukiwania z katalogiem i istniejącymi obserwacjami. W tym przebiegu do konkretnych oficjalnych materiałów przypisano poniższe 41 pozycji. Część materiałów opisuje wcześniejszy stan lub zmiany niezwiązane z dostawą. Wnioski o dostępności usług dotyczą tylko rynków wskazanych przez źródło.\nComarch e-Sklep, Shoper, SOTESHOP (SOTE), Shopify (w tym Plus), BigCommerce, Wix eCommerce, ShopWired, Selmo (w tym Selmo Paczka), Hostinger Website Builder eCommerce, WooCommerce, Shopware, CS-Cart (w tym Multi-Vendor), Bagisto, VTEX, Optimizely Configured Commerce, SCAYLE, Fynd (platforma unified commerce), Allegro (PL, CZ, SK, HU, Lokalnie), OnBuy, Depop, easyShop.com (OnCommerce), Comet (OnCommerce), Walmart Marketplace, Yahoo! Shopping Japan, Apilo (ErpBox), Sellasist, Rithum (ChannelAdvisor, CommerceHub), Lengow (w tym Netrivals), Sellercloud, Extensiv (w tym Skubana), Cin7, LitCommerce, Octopia integracje, easySales, Sendcloud, nShift (Consignor, Unifaun), EasyPost, Shipmondo, parcelLab, Envia.com, ShipHero.\n\nBez odrębnej nowej obserwacji po sprawdzeniu wybranych materiałów pozostały m.in. WooCommerce, Shopify, SOTESHOP, Depop i Sendcloud. Źródła i daty dla 15 tematów tego przeglądu znajdują się w powiązanych obserwacjach.",
+      "conclusions": "Ocena dla ORLEN Paczki\nW Polsce warto najpierw sprawdzić widoczność metod dostawy na Allegro w porównywalnych ofertach. Przy wysyłce weekendowej InPost i nadaniach kodem w Finlandii można porównać warunki dostępności usługi dla sprzedawcy i odbiorcy. Informacje o platformach zagranicznych odnoszą się do rynków i konfiguracji opisanych przez dostawców.\n\nPytania do weryfikacji\n• Do opiekuna Allegro: w których przykładowych ofertach z ORLEN Paczką opublikowana przez Allegro reguła godziny granicznej zmienia metodę widoczną przed wejściem do koszyka?\n• Do zespołu integracji: czy któryś obsługiwany partner przekazuje pliki etykiet do ShipHero? Odpowiedź rozstrzyga, czy potrzebny jest test.\n\nKolejka źródeł do dalszej kontroli (320 pozycji)\nDla poniższych pozycji ten raport nie dokumentuje wystarczającej kontroli bieżących komunikatów. W kolejnym przebiegu w pierwszej kolejności sprawdzić polskie marketplace’y i integratorów. Przy dawnej nazwie ustalić aktualnego właściciela, migrację lub datę zamknięcia.\n\nPlatformy sklepowe i oprogramowanie commerce (87)\nAptusShop (Aptus), AtomStore, cStore, Ebexo, sStore (eBiznes.pl), goShop, Idea-Commerce, IdoSell, KQS.store, RedCart, Selesto, Sellingo, Selly, shopGold, Shopelo, Shoplo, Sky-Shop, i-sklep WAPRO, 1koszyk, TakeDrop, Droplo, Home.pl eSklep, Upgates, Shoptet, UNAS, Shoprenter, Webareal, Gomag, MerchantPro, ePages, Eshop-rychle, Ecwid (Lightspeed), Squarespace Commerce, Webflow Ecommerce, Square Online, Lightspeed eCom (C-Series), Shopamine, Jumpseller, Big Cartel, Shift4Shop (3dcart), Volusion, Shoplazza, SHOPLINE, Tiendanube (Nuvemshop), Ecomplus, Vnda, CommentSold, SumUp Sklep Internetowy, Webnode, Etsy Pattern, EKM, PrestaShop, Magento Open Source i Adobe Commerce, OpenCart, osCommerce, Sylius, Drupal Commerce, OXID eShop, nopCommerce, thirty bees, Zen Cart, X-Cart, JTL-Shop, Gambio, PlentyONE (plentymarkets), Spree Commerce, Solidus, Saleor, Medusa, Vendure, Odoo eCommerce, Virto Commerce, OroCommerce, Broadleaf Commerce, HCL Commerce (IBM WebSphere Commerce), SAP Commerce Cloud (hybris), Salesforce Commerce Cloud, commercetools, Spryker, Elastic Path, Kibo Commerce, Intershop, Centra, Sana Commerce, Oracle Commerce, Commerce Layer, fabric.\n\nMarketplace’y i kanały sprzedaży (122)\nAmazon (Amazon.pl i pozostałe rynki), eBay, ERLI, EmpikPlace, Kaufland Global Marketplace, Decathlon Marketplace, Media Expert Marketplace, MediaMarktSaturn Marketplace, Morele Marketplace, Ceneo Kup Teraz, OLX (w tym Przesyłki OLX), Vinted (w tym Vinted Go), Sprzedajemy.pl, Arena.pl, Wszystko.pl, Favi, Biano, Heureka Marketplace, MALL (MALL Partner), Aukro, eMAG Marketplace, Pepita, Alza Marketplace, Pigu / PHH Group, Rozetka, Prom.ua, Kasta, Skroutz, Shopflix, Zalando Partner Program, ABOUT YOU Marketplace, OTTO Market, bol, Cdiscount (Octopia), Fnac Darty Marketplace, La Redoute Marketplace, ManoMano, Leroy Merlin Marketplace (ADEO), Castorama Marketplace (Kingfisher), B&Q Marketplace, Carrefour Marketplace, Auchan Marketplace, E.Leclerc Marketplace, Conforama Marketplace, BUT Marketplace, Boulanger Marketplace, Spartoo, Rakuten (Francja i Japonia), Fruugo, Wayfair, Back Market, Vestiaire Collective, Veepee, Privalia, Temu, AliExpress, Alibaba.com, SHEIN Marketplace, Trendyol, Etsy, TikTok Shop, Facebook Marketplace / Meta Shops, Miravia, El Corte Inglés Marketplace, Worten Marketplace, PcComponentes Marketplace, CDON, Fyndiq, Galaxus Marketplace, Digitec, Ricardo, Trade Me, ASOS Marketplace / partnerskie kanały ASOS, Yoox Marketplace, Zalora, Secret Sales, Target Plus, Best Buy Marketplace, Newegg, The Home Depot Marketplace, Macy’s Marketplace, Poshmark, Whatnot, StockX, Reverb, Mercado Libre, Magalu Marketplace, Americanas Marketplace, Casas Bahia Marketplace, Falabella Marketplace, Shopee, Lazada, Tokopedia, Bukalapak, Blibli, JD.com, Taobao, Tmall, Pinduoduo, Coupang, Gmarket, Naver Smart Store, Mercari, Qoo10, Flipkart, Meesho, Myntra, noon, Hepsiburada, Jumia, Takealot, Kogan Marketplace, MyDeal, Catch, The Iconic Marketplace, Wildberries, Ozon, Yandex Market, Daraz, Carousell, Tiki, Sendo.\n\nIntegratory, OMS i systemy łączące sprzedaż z dostawą (111)\nAvocadoSoft (Avocado), Base (BaseLinker), Eengine, EasyUploader, PowerHub, Sello NX (InsERT, także historyczne Sello), xSale, Prosta Paczka, SellRocket, SellIntegro, Linker Cloud, Global24, Alsendo (m.in. Apaczka, Sendit), Furgonetka, GlobKurier, Kurierzy.pl, Paczka w Ruchu (historyczne ścieżki), InPost ShipX i oficjalne moduły platform, ORLEN Paczka API i oficjalne wtyczki, Octolize (Flexible Shipping), WP Desk (moduły dostaw), X13, PrestaShow, Webkul, Packeta e-commerce modules, GLS ShipIT / platformy wysyłkowe GLS, DHL eCommerce API i wtyczki, DPD API i moduły dostaw, Comarch ERP (integracje e-commerce i wysyłki), WAPRO (moduły e-commerce), Subiekt GT / nexo (integracje wysyłkowe), enova365 (integracje wysyłkowe), IdoSell Broker, Shoper Przesyłki, ChannelEngine, Channable, Linnworks, Shoppingfeed, Tradebyte, Channel Pilot Pro, Productsup, Sellbrite, SellerActive, Brightpearl, Veeqo, Order Desk, Zoho Inventory, Patchworks, Jitterbit / eBridge Connections, Celigo, Koongo, Magnalister, CedCommerce, Shopping Cart Elite, M2E Pro (M2E Cloud), Billbee, JTL-Wawi, Afterbuy, Xentral, Lobster, ChannelUnity, Expandly, Iziflux, BeezUP, Mirakl (w tym Connect), ChannelDock, ProductsFlow, Metapack, ShipStation, Shippo, Easyship, ShipEngine, Packlink PRO, ShippyPro, Starshipit, Shiptheory, Webshipper, Transsmart, Seven Senders, Paack, AfterShip, Narvar, Shipup, Loop Returns, ReturnGO, ReBOUND, ZigZag Global, Happy Returns, Doddle, ShipBob, Huboo, byrd, fulfillmenttools, Shipcloud, Shiprocket, ClickPost, Shipway, ShipWorks, Sorted, Swyft, Swap Commerce, Sendle, LetMeShip, parcel.one, Sendungsverfolgung PAQATO, ProShip, Pitney Bowes (API wysyłkowe), Descartes (w tym ShipRush), Bringg, FarEye, Easy WMS (Mecalux, integracje wysyłkowe).",
+      "actions": "Działaj teraz\n1. Opiekun oferty dla sprzedawców — przed pierwszym weekendem od 28 listopada porównać zasady świątecznych podjazdów InPost z własną ofertą. Rezultatem ma być informacja, komu i kiedy można zaproponować odbiór.\n2. Zespół integracji — na najbliższym dyżurze ustalić, czy któryś partner wysyła do ShipHero adresy plików etykiet. Jeśli tak, sprawdzić przykładowe etykiety PDF i termiczne, żeby wychwycić odrzucenia przy zapisie przesyłki.\n\nZaplanuj\n3. Opiekun Allegro — do kolejnego przeglądu porównać reprezentatywne oferty uwzględniające ORLEN Paczkę, w tym jedną, w której inna metoda ma późniejszą godzinę wysyłki tego samego dnia.\n4. Opiekun integracji sklepowych — jeśli partner korzysta z SCAYLE i planuje włączyć zapamiętywanie punktów, przed aktywacją przetestować wybór czynnego i niedostępnego punktu. Planowana data wydania produkcyjnego to 2 grudnia.\n5. Opiekun marketplace u sprzedawcy korzystającego z Allegro SUUS Logistics — przed 30 grudnia ustalić zastępczą metodę obsługi gabarytów i sprawdzić jej obecność w cenniku.\n\nPozostałe 10 tematów pozostaje do obserwacji.",
+      "items": [
+        {
+          "id": "estimate",
+          "title": "Allegro wyjaśnia sposób prezentacji czasu dostawy"
+        },
+        {
+          "id": "suus",
+          "title": "Allegro wycofa metodę dostawy SUUS Logistics"
+        },
+        {
+          "id": "weekend",
+          "title": "InPost rozszerza weekendowe odbiory przed świętami"
+        },
+        {
+          "id": "zones",
+          "title": "InPost zmienia godziny graniczne dla wybranych kodów"
+        },
+        {
+          "id": "redirect",
+          "title": "Stałe przekierowanie paczek w aplikacji InPost"
+        },
+        {
+          "id": "market-50f907311f36604b9db45fbb5affa6e5",
+          "title": "Arvato potwierdza obsługę wysyłek i zwrotów One Fulfillment pod Zgierzem"
+        },
+        {
+          "id": "market-scayle-zapamietane-punkty-20261125",
+          "title": "SCAYLE zapowiada ponowny wybór zapamiętanego punktu odbioru"
+        },
+        {
+          "id": "market-shiphero-linki-etykiet-20261123",
+          "title": "ShipHero sprawdza adres pliku etykiety przy tworzeniu przesyłki"
+        },
+        {
+          "id": "market-easysales-kartony-20261125",
+          "title": "easySales przekazuje przewoźnikowi wagę i wymiary nietypowej paczki"
+        },
+        {
+          "id": "market-shipmondo-matkahuolto-20261126",
+          "title": "Shipmondo udostępnia fińskie nadania i zwroty przez Matkahuolto"
+        },
+        {
+          "id": "market-fynd-nshift-20261125",
+          "title": "Fynd i nShift zapowiadają współpracę przy dostawach dla brytyjskich sklepów"
+        },
+        {
+          "id": "market-sellercloud-walmart-etykiety-20261123",
+          "title": "Sprzedawcy Walmart Marketplace mogą kupować etykiety w Sellercloud"
+        },
+        {
+          "id": "market-bagisto-wysylki-252-20261123",
+          "title": "Bagisto 2.5.2 usuwa blokadę wysyłki towarów bez śledzenia stanów"
+        },
+        {
+          "id": "market-onbuy-octopia-20261124",
+          "title": "Octopia rozszerza współpracę z OnBuy o kanały sprzedaży na dziewięciu rynkach"
+        },
+        {
+          "id": "market-envia-aktywacja-uslug-20261123",
+          "title": "Envia.com odróżnia wycenę od możliwości nadania przesyłki"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "review",
+    "id": "radar-okres-2026-11-30",
+    "version": 1,
+    "at": "2026-11-30T17:37:43.180Z",
+    "data": {
+      "title": "Monitoring rynku e-commerce · 27–30 listopada 2026",
+      "week": "2026-11-30",
+      "completed": "2026-11-30",
+      "area": "Oba obszary",
+      "summary": "Najkrócej\nOd 27 listopada 2026, godz. 16:22:37, do 30 listopada 2026, godz. 18:33:23 (Europe/Warsaw) potwierdzono 10 zmian istotnych dla dostaw. Dwie wymagają bieżącego sprawdzenia w sklepach, których dotyczą, dwie można zaplanować, a sześć pozostaje do obserwacji. Nie znaleziono potwierdzenia przerwy w nadawaniu ORLEN Paczki, wydruku etykiet ani pobieraniu statusów. Do sprawdzenia pozostają sposób przekazania punktu przez nową ścieżkę IdoSell i mapowanie metody odbioru w easySales/UNAS. Uwzględniono materiały z 27 listopada pominięte w poprzednim zestawieniu.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki. Sprawdzono m.in. dokumentację ORLEN Paczki, Selmo Paczki, Apilo, Sellasist i Comarch oraz materiały Allegro, Empiku i ERLI. Pokazują istniejące usługi lub konfigurację. Dokument ERLI pochodzi z 2023 r., a cennik Empiku oddziela własne dostawy sieci od warunków sprzedawców EmpikPlace.\n\nCo wymaga decyzji lub działania\nPlatforma | Kogo dotyczy | Co może się stać | Zalecane działanie | Termin | Priorytet\n--- | --- | --- | --- | --- | ---\nAllegro | Sklepy z deklaracją wysyłki w 2 lub 3 dni | Przy ofercie pojawi się późniejszy termin mimo sprawnego nadawania | Porównać deklarację z możliwościami magazynu | W okresie szczytu | Działaj teraz\neasySales / UNAS | Sklepy mapujące rodzaje odbioru | Zamówienie może trafić do niewłaściwej ścieżki wysyłki | Porównać rodzaj odbioru, metodę i punkt w zamówieniu | Przed kolejną serią nadań | Działaj teraz\nIdoSell | Sklepy z Express Checkout i odbiorem w punkcie | Brakuje potwierdzenia, jak wybrany punkt trafia do zamówienia | Poprosić o potwierdzenie na przykładowym zamówieniu | Przed rekomendacją zakupów w rozmowie | Zaplanuj\neasySales / eMAG | Sklepy zmieniające ustawienie korekt | Anulowanie może być mylone ze zwrotem po nadaniu | Porównać oba scenariusze | Przed zmianą ustawienia | Zaplanuj\n\nWyjaśnienie zmian\n• Allegro do początku 2027 r. czasowo pomija fakt, że sklep wysyła szybciej niż zadeklarował. Osobno rozszerzyło kalkulator Smart! o wysyłki międzynarodowe.\n• IdoSell umożliwia finalizację w rozmowie w sklepach z Express Checkout. Bez tej usługi klient przechodzi do zwykłego koszyka. Shopify opisuje opcjonalne rozróżnienie sklepu stacjonarnego od miejsca odbioru w wersji 2027-01.\n• easySales wprowadziło mapowanie rodzajów odbioru do UNAS i opcjonalną zmianę klasyfikacji zwrotów eMAG. Rozszerzyło także rozliczanie kosztów wysyłki oraz umieszczanie wariantu produktu na etykiecie.\n• GAPLI w wersji 1.44.0 odczytuje listy przewozowe od hurtowni. Producent nie podał nazw przewoźników w tym komunikacie.\n\nLogistyka e-commerce — Polska + Europa\n• Austria, komunikat FedEx z 30 listopada. Dodatkowe kwalifikujące się przesyłki z Europy może doręczyć Österreichische Post. Nadawca zachowuje sposób nadania i śledzenia, a odbiorca może dostać powiadomienie oraz opcje odbioru od poczty. Ocena dla ORLEN Paczki — przykład partnerskiej obsługi ostatniego etapu dostawy, bez potwierdzonego wpływu na usługę w Polsce. Szczegóły i źródło w powiązanej obserwacji.\n• Polska. Sezonowe odbiory InPost i zmiana przypisania kodów od 3 grudnia znalazły się już w poprzednim przeglądzie. W przejrzanych materiałach brak nowego komunikatu o zmianie tych warunków.\n\nZakres kontroli\nWyszukiwaniem objęto pełny wykaz 104 platform sklepowych, 129 marketplace’ów i kanałów sprzedaży oraz 128 integratorów. Zweryfikowane zdarzenia i bezpośrednie źródła są w 10 powiązanych wpisach. Rozpoznano i dodano do dalszego monitoringu GAPLI, dla którego sprawdzono datowane wydanie. Nie ustalono daty wejścia firmy na polski rynek.\nWśród oficjalnych materiałów przeczytanych bez osobnej nowej obserwacji były wybrane komunikaty lub dokumentacje ORLEN Paczki, InPost, DPD Polska, Geopost/Chronopost, GLS Spain, Royal Mail, Selmo, Apilo, Sellasist, Comarch, ERLI, Empiku, WooCommerce, PrestaShop, Wix, SOTESHOP, Bagisto, eBay, Walmart Marketplace, SCAYLE, ShipHero, Sendcloud, EasyPost i Pitney Bowes. Słowo „sprawdzono” dotyczy wskazanego materiału. Nie potwierdza kompletności wszystkich aktualizacji produktu.\nDo nadrobienia pozostają pozycje pełnego wykazu poza wymienionymi i opisanymi w obserwacjach. Kwerendy grupowe dla tych pozycji nie potwierdzają braku zmian. Priorytet następnej kontroli mają aktualne komunikaty EmpikPlace i ERLI dla sprzedawców, Media Expert Marketplace, MediaMarkt Marketplace, integratorzy ERP oraz datowane wydania dotyczące wysyłek spoza Polski. W samych cennikach, katalogach i stronach logowania brakuje podstaw do datowania uruchomienia.",
+      "conclusions": "Ocena dla ORLEN Paczki\nNajbardziej widoczna dla kupującego zmiana dotyczy terminu na Allegro. Nie ma podstaw, aby na jej podstawie zmieniać parametry przewozu. Dla integracji większe znaczenie ma zachowanie wybranego punktu przy finalizacji w rozmowie lub przekazywaniu zamówienia między systemami.\n\nPytania do IT lub dostawców\n1. Do IdoSell. Czy kupujący w ścieżce Agentic Checkout z Express Checkout może wskazać lub zmienić punkt ORLEN Paczki i gdzie identyfikator punktu jest przekazywany w zamówieniu? Odpowiedź rozstrzyga, czy można polecać tę ścieżkę sklepom z odbiorem w punkcie.\n2. Do easySales, gdy sklep używa UNAS z ORLEN Paczką. Czy poza nazwą metody do UNAS trafia też identyfikator konkretnego punktu lub automatu? To pozwoli ocenić, czy po eksporcie można przygotować prawidłowe nadanie.",
+      "actions": "Plan działań\n• Opiekun marketplace, teraz. Wytypować oferty Allegro z deklaracją 2–3 dni, porównać ją z faktyczną wysyłką i realnymi możliwościami w szczycie sezonu.\n• Administrator połączenia easySales/UNAS, przed następną serią nadań. Potwierdzić na próbie, że metoda i punkt w zamówieniu są zgodne z wyborem kupującego.\n• Zespół integracji, przed rekomendacją Agentic Checkout. Uzyskać potwierdzenie IdoSell lub sprawdzić zakończone zamówienie z odbiorem w punkcie.\n• Administrator integracji eMAG, przed zmianą ustawienia. Porównać status dwóch zamówień po korekcie faktury, jednego sprzed wysyłki i drugiego po nadaniu.\n\nPozostałe obserwacje\nZmiany kalkulatorów, szablonów i punktów odbioru konkurencyjnego przewoźnika pozostają do obserwacji. Allegro wcześniej zapowiedziało nowe powody zwrotu w motoryzacji na 30 listopada. Nie znaleziono osobnego komunikatu potwierdzającego uruchomienie w dniu przeglądu. Źródło wcześniejszej zapowiedzi: https://developer.allegro.pl/news/zwroty-klienckie-30-listopada-2026-dodamy-nowe-powody-zwrotu-towaru-4RexjR1EAfD",
+      "items": [
+        {
+          "id": "market-ec8455ef3554d31f94df8818e981a186",
+          "title": "Allegro wydłuża prezentowany termin przy deklaracji wysyłki w 2 lub 3 dni"
+        },
+        {
+          "id": "market-9380ffe02b40c6b5748269af5db2fdfd",
+          "title": "Kalkulator Allegro Smart! uwzględnia międzynarodowy koszt dostawy"
+        },
+        {
+          "id": "market-127d6779f67f71db85bd78022a8b9b60",
+          "title": "IdoSell uruchamia zakupy w rozmowie. Wybór punktu wymaga potwierdzenia"
+        },
+        {
+          "id": "market-ed56fb74a40c9d6f6e9c73bd25224ed2",
+          "title": "Shopify w wersji 2027-01 rozróżnia sklep stacjonarny i miejsce odbioru"
+        },
+        {
+          "id": "market-18a065174802fce46307befa70de1ccf",
+          "title": "easySales przekazuje do UNAS osobne metody dla automatu, punktu i odbioru osobistego"
+        },
+        {
+          "id": "market-ca4cb9b59b259ce859d05972d95fc683",
+          "title": "easySales pozwala odróżnić anulowanie przed wysyłką od zwrotu w eMAG"
+        },
+        {
+          "id": "market-7932a39ff142eb43743c54dc8672e3dc",
+          "title": "easySales rozlicza wysyłkę i etykiety zwrotne w wyniku na zamówieniu"
+        },
+        {
+          "id": "market-1c7e497425a8154dbb874d0938198cf4",
+          "title": "easySales umożliwia wydruk wariantu produktu na etykiecie wysyłkowej"
+        },
+        {
+          "id": "market-79c604a384ee390fe33ee27238b22fb0",
+          "title": "GAPLI automatycznie odczytuje listy przewozowe od hurtowni"
+        },
+        {
+          "id": "market-b5ae64415a5e270cab95b26b61017208",
+          "title": "FedEx rozszerza doręczenia przez austriacką pocztę dla wybranych paczek z Europy"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "review",
+    "id": "radar-okres-2026-12-18",
+    "version": 1,
+    "at": "2026-12-18T00:03:22.494Z",
+    "data": {
+      "title": "Monitoring rynku e-commerce · 30 listopada – 18 grudnia 2026",
+      "week": "2026-12-14",
+      "completed": "2026-12-18",
+      "area": "Oba obszary",
+      "summary": "Najkrócej\nPrzegląd obejmuje zaległy okres od 30 listopada 2026, godz. 18:33:23 do 18 grudnia 2026, godz. 01:01:07 (Europe/Warsaw). W rejestrze brak pośrednich przeglądów. Potwierdzono 10 zmian, w tym 3 do sprawdzenia teraz, 2 do zaplanowania i 5 do obserwacji. Allegro zmienia widoczność terminów i maksymalne ceny ORLEN Paczki poza Smart! W wybranych integracjach Shopify i WooCommerce błędna obsługa zamówienia może skutkować utratą danych punktu. W przejrzanych komunikatach nie potwierdzono ogólnej przerwy w nadawaniu, drukowaniu etykiet lub pobieraniu statusów.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki. Dotyczy sprawdzonych źródeł. Dokumentacja Shoper, Selmo Paczki, Apilo i Comarch opisuje dostępne funkcje bez potwierdzenia nowego uruchomienia w tym okresie.\n\nCo wymaga decyzji lub działania\nPlatforma | Kogo dotyczy | Co może się stać | Zalecane działanie | Termin | Priorytet\n--- | --- | --- | --- | --- | ---\nAllegro | Oferty ORLEN Paczki | Zniknie oznaczenie dostawy przed świętami | Sprawdzić deklarację i widoczną godzinę wysyłki | 18 grudnia | Działaj teraz\nWooCommerce | Integracje reagujące na robocze zamówienia | Import może się nie rozpocząć | Sprawdzić pierwsze powiadomienie i punkt | Przed aktualizacją do 11.4.1 | Działaj teraz\nShopify | Aplikacje odczytujące pierwszą grupę dostawy | Odbiór osobisty może zastąpić wysyłkę | Przetestować koszyk mieszany | Teraz | Działaj teraz\nAllegro | Sprzedaż poza Smart! | Cena dla klienta może wzrosnąć wcześniej niż opłata dla sprzedawcy | Porównać cenniki | Do 28 grudnia | Zaplanuj\neasySales | Firmy z różnymi danymi płatnika i odbiorcy | Inna firma na wydruku | Porównać etykietę z zamówieniem | Przed kolejną wysyłką firmową | Zaplanuj\n\nWyjaśnienie zmian\nAllegro od 18 grudnia ogranicza oznaczenie dostawy świątecznej do szybkich nadań. Dla kwalifikujących się automatów ORLEN Paczki granicą jest 23 grudnia, dla punktów 22 grudnia. Od 28 grudnia będzie można ustawić 10,99 zł zamiast 10,49 zł poza Smart! Termin zmiany rozliczeń to 11 stycznia 2027.\nWooCommerce pomija powiadomienia z roboczego etapu zamówienia. Shopify uwzględnia odbiór w sklepie w grupach dostawy i pokazuje w katalogu szacowane ceny, które mogą nie obejmować wyceny przewoźnika. easySales rozpoznaje wysyłkę z magazynu Allegro, zmienia dane firmy na etykiecie i pozwala uruchamiać reguły na podstawie stanu realizacji w Shopify.\n\nLogistyka e-commerce — Polska + Europa\nPolska, 9 grudnia. InPost podał 22 grudnia jako granicę nadań objętych gwarancją, z godziną zależną od strefy. Dania, 8 grudnia. Sendcloud testuje z DAO dostawy do punktów i zwroty bez etykiety. Ocena dla ORLEN Paczki. Oba rozwiązania można porównać z własnymi warunkami obsługi. Bezpośrednie źródła i ograniczenia są w powiązanych obserwacjach.\n\nZakres kontroli\nKwerendy objęły 361 pozycji katalogu. Zmiany potwierdzono dla Allegro, Shopify, WooCommerce, easySales, InPost i Sendcloud. Wśród przejrzanych materiałów bez nowego wpisu były ORLEN Paczka, Selmo, Apilo, Comarch e-Sklep, Shoper, PrestaShop, SOTESHOP, GAPLI, Wix, OTTO i Royal Mail. Sprawdzono tylko wybrane dokumenty i komunikaty tych podmiotów. Brak potwierdzenia nowego polskiego kanału sprzedaży z udokumentowaną zmianą dostawy. Do nadrobienia pozostają pozostałe pozycje katalogu, w pierwszej kolejności ERLI, EmpikPlace, Media Expert, MediaMarkt, Decathlon, Amazon, integracje systemów ERP oraz komunikaty przewoźników zagranicznych. Sam wynik wyszukiwania nie potwierdza braku zmian.",
+      "conclusions": "Ocena dla ORLEN Paczki\nNajpierw warto sprawdzić, czy klient widzi prawidłowy termin i czy sklep przekazuje właściwy punkt po finalizacji. Cena poza Smart! jest maksymalną kwotą dla kupującego.\n\nPytania do IT lub dostawców\n• Do zespołu Shopify. Czy dla koszyka z odbiorem osobistym i wysyłką punkt ORLEN Paczki przypisujemy do odpowiedniej grupy? To rozstrzyga ryzyko pomylenia metod.\n• Do zespołu WooCommerce. Czy do zapisania punktu używamy aktualizacji zamówienia w stanie roboczym? Od odpowiedzi zależy zakres testów przed aktualizacją.",
+      "actions": "Plan działań\n1. Opiekun Allegro, 18 grudnia. Porównać widoczność oznaczenia dla automatu i punktu przy tym samym czasie wysyłki.\n2. Zespół integracji, teraz dla Shopify i przed aktualizacją WooCommerce. Potwierdzić jedno nadanie z właściwym punktem po zmianie metody i ponowieniu płatności.\n3. Opiekun cenników, przed 28 grudnia. Ustalić datę zmiany ceny widocznej dla kupującego.\n4. Wsparcie easySales, przed kolejnym nadaniem z odrębnym płatnikiem. Sprawdzić nazwę firmy na etykiecie.\n\nPozostałe obserwacje\nBrak własnej etykiety dla One Fulfillment jest zamierzony. Status realizacji Shopify nie potwierdza doręczenia. Brak ceny w katalogu Shopify nie oznacza bezpłatnej dostawy.",
+      "items": [
+        {
+          "id": "market-allegro-swieta-20261217",
+          "title": "Allegro może pokazywać dostawę przed świętami do 23 grudnia dla automatów ORLEN Paczki"
+        },
+        {
+          "id": "market-allegro-poza-smart-20270111",
+          "title": "Poza Smart! maksymalna cena dostawy ORLEN Paczką wzrośnie z 10,49 do 10,99 zł"
+        },
+        {
+          "id": "market-woo-1141-drafts",
+          "title": "WooCommerce 11.4.1 zmienia kolejność powiadomień o zamówieniu"
+        },
+        {
+          "id": "market-shopify-grupy-20261207",
+          "title": "Koszyk Shopify może zwracać jednocześnie wysyłkę i odbiór osobisty"
+        },
+        {
+          "id": "market-shopify-catalog-20261204",
+          "title": "Shopify pokazuje szacowany koszt i termin dostawy w katalogu"
+        },
+        {
+          "id": "market-easysales-of-20261216",
+          "title": "Zamówienia One Fulfillment omijają druk etykiety sprzedawcy"
+        },
+        {
+          "id": "market-easysales-odbiorca-20261216",
+          "title": "Na etykiecie easySales drukuje firmę odbiorcy zamiast płatnika"
+        },
+        {
+          "id": "market-easysales-realizacja-20261217",
+          "title": "Status realizacji Shopify może uruchomić automatyzację w easySales"
+        },
+        {
+          "id": "market-inpost-swieta-20261209",
+          "title": "InPost podaje godziny graniczne dla dostawy przed świętami"
+        },
+        {
+          "id": "market-dao-sendcloud-20261208",
+          "title": "Sendcloud testuje nadania z Danii i zwroty bez etykiety przez DAO"
+        }
+      ]
+    }
+  }
+]

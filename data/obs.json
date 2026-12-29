@@ -1,0 +1,1390 @@
+[
+  {
+    "kind": "obs",
+    "id": "weekend",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "InPost rozszerza weekendowe odbiory przed świętami",
+      "summary": "Od 28 listopada do 20 grudnia sprzedawcy mogą zamawiać odbiór przesyłek również w niedziele. Usługa dotyczy klientów Managera Paczek i WebTruckera.",
+      "published": "2026-11-26",
+      "event": "2026-11-28",
+      "country": "Polska",
+      "category": "Odbiory",
+      "tags": "sezon świąteczny, odbiory",
+      "operator": "InPost",
+      "platform": "",
+      "eventType": "Zmiana usługi",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "actions": "Porównać dostępność weekendowych odbiorów w ofercie dla sprzedających.",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-weekendowe-nadania-w-okresie-przedswiatecznym-odbiory-paczek-w-soboty-i-niedziele"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "suus",
+    "version": 1,
+    "at": "2026-11-27T15:33:25.385Z",
+    "data": {
+      "title": "Allegro wycofa metodę dostawy SUUS Logistics",
+      "summary": "Allegro zapowiedziało zakończenie obsługi metody Allegro SUUS Logistics od 30 grudnia.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-25",
+      "event": "2026-12-30",
+      "country": "Polska",
+      "operator": "SUUS Logistics",
+      "platform": "Allegro",
+      "eventType": "Zmiana usługi",
+      "category": "Dostawy gabarytowe",
+      "tags": "marketplace, gabaryty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/od-30-grudnia-nie-skorzystasz-juz-z-metody-allegro-suus-logistics-9gekkwkM6uv"
+        }
+      ],
+      "conclusions": "27.11.2026. Sprzedawcy mogą dodać metodę Allegro XL SUUS Logistics lub inną dostawę wielkogabarytową. Gdy dotychczasowa metoda SUUS jest jedyną i nie zostanie zastąpiona, 30 grudnia Allegro doda do cennika metodę „Dostawa przez sprzedającego”.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "estimate",
+    "version": 1,
+    "at": "2026-11-27T15:33:30.099Z",
+    "data": {
+      "title": "Allegro wyjaśnia sposób prezentacji czasu dostawy",
+      "summary": "Platforma opublikowała sprostowanie dotyczące informacji o przewidywanym czasie dostawy, które widzą kupujący.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-25",
+      "event": "",
+      "country": "Polska",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Komunikat",
+      "category": "Czas dostawy",
+      "tags": "marketplace, czas dostawy",
+      "status": "Do weryfikacji",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/sprawdz-jak-wyswietlamy-kupujacym-informacje-o-przewidywanym-czasie-dostawy-oAb8dM20dHK"
+        }
+      ],
+      "conclusions": "27.11.2026. Allegro potwierdza, że przy ofercie wyświetla przewidywany termin najszybszej dostawy i cenę tej samej metody. Gdy kilka metod ma podaną godzinę wysyłki tego samego dnia, wyświetla tę z najpóźniejszą godziną niezależnie od ceny. Wpływ na konkretne oferty z ORLEN Paczką wymaga sprawdzenia.",
+      "actions": "Sprawdzić, jak informacja jest prezentowana przy metodach ORLEN Paczka."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "redirect",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "Stałe przekierowanie paczek w aplikacji InPost",
+      "summary": "Odbiorca może wskazać preferowany automat, do którego będą przekierowywane kwalifikujące się przesyłki kurierskie.",
+      "published": "2026-11-24",
+      "event": "",
+      "country": "Polska",
+      "category": "Dostawa OOH",
+      "tags": "OOH, aplikacja",
+      "operator": "InPost",
+      "platform": "",
+      "eventType": "Zmiana usługi",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-wybierz-swoj-paczkomat-i-ustaw-automatyczne-przekierowanie"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "zones",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "InPost zmienia godziny graniczne dla wybranych kodów",
+      "summary": "Zmiana przypisania kodów pocztowych do stref wpłynie na nadania w automatach, punktach i odbiory na żądanie. Stałe podjazdy zachowują dotychczasowy harmonogram.",
+      "published": "2026-11-23",
+      "event": "2026-12-03",
+      "country": "Polska",
+      "category": "Sieć punktów",
+      "tags": "OOH, godziny graniczne",
+      "operator": "InPost",
+      "platform": "",
+      "eventType": "Zmiana operacyjna",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-nowa-organizacja-podzialu-strefowego-od-3-grudnia-2026-r"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "base",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "Base rozszerza obsługę zwrotów częściowych z Allegro",
+      "summary": "Październikowa aktualizacja umożliwia rozliczenie kolejnego zwrotu części tej samej pozycji zamówienia. Base dodał też komunikat o przerwanym pobieraniu zamówień z Allegro.",
+      "published": "2026-11-20",
+      "event": "",
+      "country": "Polska",
+      "category": "Zwroty",
+      "tags": "zwroty, Allegro",
+      "operator": "",
+      "platform": "Base",
+      "eventType": "Integracja",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "actions": "Przejrzeć obsługę wielu zwrotów dla jednego zamówienia w integracjach.",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "Base",
+          "url": "https://base.com/pl-PL/blog/spis-aktualizacji-pazdziernik-2026/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "price",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "Nowe stawki InPost dla przesyłek Allegro",
+      "summary": "Od 11 stycznia zmienią się ceny usług automatowych i kurierskich InPost na Allegro. Komunikat obejmuje stawki podstawowe oraz dopłaty.",
+      "published": "2026-11-19",
+      "event": "2027-01-11",
+      "country": "Polska",
+      "category": "Ceny",
+      "tags": "Allegro, ceny",
+      "operator": "InPost",
+      "platform": "Allegro",
+      "eventType": "Zmiana cennika",
+      "status": "Do weryfikacji",
+      "important": true,
+      "analysis": true,
+      "actions": "Zestawić opublikowane stawki z warunkami porównywalnych metod dostawy.",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-zmiana-cennikow-allegro-paczkomatr-247-inpost-i-allegro-kurier-inpost-od-11-stycznia"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "woo-patch",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "WooCommerce 11.3.1 ze zmianami w finalizacji zamówień",
+      "summary": "Wydanie aktualizuje m.in. sprawdzanie adresów, obliczenia kosztów dostawy oraz uprawnienia API.",
+      "published": "2026-11-19",
+      "event": "2026-11-19",
+      "country": "Globalny",
+      "category": "Wtyczki",
+      "tags": "wtyczki, checkout",
+      "operator": "",
+      "platform": "WooCommerce",
+      "eventType": "Aktualizacja",
+      "status": "Do weryfikacji",
+      "important": true,
+      "analysis": true,
+      "actions": "Sprawdzić wybór punktu odbioru w koszyku po aktualizacji platformy.",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "WooCommerce",
+          "url": "https://developer.woocommerce.com/2026/11/19/woocommerce-11-3-1/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "woo-policy",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "WooCommerce dodaje ustawienie strony polityki zwrotów",
+      "summary": "Wersja 11.3.0 pozwala wskazać stronę z zasadami zwrotów. Zmienia także sposób prezentacji promocji i galerii produktów.",
+      "published": "2026-11-11",
+      "event": "2026-11-11",
+      "country": "Globalny",
+      "category": "Zwroty",
+      "tags": "zwroty, sklep",
+      "operator": "",
+      "platform": "WooCommerce",
+      "eventType": "Aktualizacja",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "WooCommerce",
+          "url": "https://developer.woocommerce.com/2026/11/11/woocommerce-11-3-0-release-notes/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "presta",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "PrestaShop udostępnia wersję 9.2.1",
+      "summary": "Wydanie zawiera poprawki bezpieczeństwa, zmiany w panelu administracyjnym oraz aktualizacje modułów.",
+      "published": "2026-11-09",
+      "event": "2026-11-09",
+      "country": "Globalny",
+      "category": "Wtyczki",
+      "tags": "wtyczki, wersje",
+      "operator": "",
+      "platform": "PrestaShop",
+      "eventType": "Aktualizacja",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "PrestaShop",
+          "url": "https://build.prestashop-project.org/news/2026/prestashop-9-2-1-security-release/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "woo-nov",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "WooCommerce 11.2.2 aktualizuje obsługę API",
+      "summary": "Wydanie wprowadza poprawki w Store API i REST API oraz w walidacji danych importowanych z CSV.",
+      "published": "2026-11-04",
+      "event": "2026-11-04",
+      "country": "Globalny",
+      "category": "Integracje",
+      "tags": "API, wtyczki",
+      "operator": "",
+      "platform": "WooCommerce",
+      "eventType": "Aktualizacja",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "WooCommerce",
+          "url": "https://developer.woocommerce.com/2026/11/04/woocommerce-11-2-2-release-notes/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "terms",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "InPost uwzględnia stałe przekierowania w regulaminie",
+      "summary": "Zmiana regulaminu rozszerza dotychczasową usługę przekierowania o stałą preferencję odbioru w automacie lub punkcie.",
+      "published": "2026-10-27",
+      "event": "2026-11-10",
+      "country": "Polska",
+      "category": "Dostawa OOH",
+      "tags": "OOH, PUDO",
+      "operator": "InPost",
+      "platform": "",
+      "eventType": "Zmiana regulaminu",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-zmiany-w-regulaminach-inpost-od-10-listopada-2026-r"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "woo-beta",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "WooCommerce udostępnia wersję testową 11.3",
+      "summary": "Zespół opublikował pierwszą wersję beta i wskazówki dla twórców rozszerzeń przed listopadowym wydaniem.",
+      "published": "2026-10-26",
+      "event": "",
+      "country": "Globalny",
+      "category": "Wtyczki",
+      "tags": "wtyczki, testy",
+      "operator": "",
+      "platform": "WooCommerce",
+      "eventType": "Zapowiedź",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "WooCommerce",
+          "url": "https://developer.woocommerce.com/2026/10/26/woocommerce-11-3-pre-release/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "allegro-days",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "Allegro publikuje jesienny harmonogram przewoźników",
+      "summary": "Komunikat zestawia plan odbiorów i doręczeń w dni świąteczne w Polsce, Czechach, Słowacji i na Węgrzech.",
+      "published": "2026-10-23",
+      "event": "",
+      "country": "Europa Środkowa",
+      "category": "Cross-border",
+      "tags": "cross-border, harmonogram",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Zmiana operacyjna",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/sprawdz-jak-beda-pracowac-przewoznicy-w-pazdzierniku-i-listopadzie-nnP6LGk0mtb"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "inpost-days",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "Listopadowy harmonogram nadań InPost",
+      "summary": "Operator opisał organizację odbiorów i doręczeń na przełomie października i listopada oraz w okolicach 11 listopada.",
+      "published": "2026-10-21",
+      "event": "2026-10-31",
+      "country": "Polska",
+      "category": "Odbiory",
+      "tags": "harmonogram",
+      "operator": "InPost",
+      "platform": "",
+      "eventType": "Zmiana operacyjna",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-harmonogram-swiadczenia-uslug-inpost-w-listopadzie-0"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "dpd-days",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "title": "DPD podaje terminy doręczeń wokół listopadowych świąt",
+      "summary": "Komunikat dla nadawców opisuje terminy doręczeń paczek przekazanych 30 i 31 października oraz 10 listopada.",
+      "published": "2026-09-29",
+      "event": "2026-10-30",
+      "country": "Polska",
+      "category": "Odbiory",
+      "tags": "harmonogram",
+      "operator": "DPD",
+      "platform": "",
+      "eventType": "Zmiana operacyjna",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "DPD",
+          "url": "https://www.dpd.com/pl/pl/2026/09/29/tryb-pracy-dpd-polska-w-iv-kwartale-2026/"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-50f907311f36604b9db45fbb5affa6e5",
+    "version": 1,
+    "at": "2026-11-27T15:05:28.801Z",
+    "data": {
+      "title": "Arvato potwierdza obsługę wysyłek i zwrotów One Fulfillment pod Zgierzem",
+      "summary": "23 listopada Arvato opisało działalność centrum w Dąbrówce koło Zgierza. Pierwsze zamówienia wysłano 30 września. Na rzecz sprzedających korzystających z One Fulfillment by Allegro centrum przyjmuje towary, kompletuje i wysyła zamówienia oraz obsługuje zwroty.",
+      "area": "Przegląd logistyki e-commerce",
+      "published": "2026-11-23",
+      "event": "2026-09-30",
+      "country": "Polska",
+      "operator": "Arvato",
+      "platform": "Allegro",
+      "eventType": "Uruchomienie operacyjne",
+      "category": "Fulfillment",
+      "tags": "One Fulfillment, zwroty, wysyłka",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Arvato",
+          "url": "https://arvato.com/pl/o-nas/arvato-news/allegro-i-arvato-oficjalnie-otwieraja-nowe-centrum-logistyczne-dla-one-fulfillment-by-allegro"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki: komunikat identyfikuje miejsce obsługi zamówień i zwrotów Allegro. Udział poszczególnych przewoźników w odbiorach z tego magazynu pozostaje niepotwierdzony.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-scayle-zapamietane-punkty-20261125",
+    "version": 1,
+    "at": "2026-11-27T15:32:42.231Z",
+    "data": {
+      "title": "SCAYLE zapowiada ponowny wybór zapamiętanego punktu odbioru",
+      "summary": "Od 25 listopada funkcja jest dostępna w wersji testowej. Wdrożenie produkcyjne zaplanowano na 2 grudnia. Po włączeniu funkcji zalogowany kupujący może ponownie wybrać punkt odbioru. Sklep sprawdzi jego dostępność dla bieżącego zamówienia i zaproponuje mapę, jeśli punkt jest niedostępny.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-25",
+      "event": "2026-12-02",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "SCAYLE",
+      "eventType": "Zapowiedź wdrożenia",
+      "category": "Punkty odbioru",
+      "tags": "checkout, punkty odbioru, mapa",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "SCAYLE · wersja 2.1.97",
+          "url": "https://scayle.dev/release-notes#:~:text=Saved%20collection%20points%20and%20store%20pickups"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Przydatny scenariusz testowy dla sklepów oferujących odbiór w punktach. Komunikat dotyczy mechanizmu platformy i nie wskazuje integracji z ORLEN Paczką.",
+      "actions": "Przy wdrożeniu w sklepie z odbiorem punktowym sprawdzić wybór aktywnego i niedostępnego punktu."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shiphero-linki-etykiet-20261123",
+    "version": 1,
+    "at": "2026-11-27T15:32:48.409Z",
+    "data": {
+      "title": "ShipHero sprawdza adres pliku etykiety przy tworzeniu przesyłki",
+      "summary": "Przy tworzeniu przesyłki lub dodawaniu etykiety system sprawdza format odsyłacza do pliku. Adres musi zawierać protokół HTTP lub HTTPS i nazwę hosta. Limity długości zależą od pola. Nieprawidłowy odsyłacz może uniemożliwić zapis etykiety.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-23",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "ShipHero",
+      "eventType": "Zmiana API",
+      "category": "Etykiety",
+      "tags": "etykiety, nadawanie, API",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "ShipHero · zmiany z 23 listopada",
+          "url": "https://developer.shiphero.com/changelog/#:~:text=2026%20November%2023rd"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Ryzyko dotyczy partnera, który przekazuje własne pliki etykiet do ShipHero. Komunikat nie wskazuje konkretnych przewoźników.",
+      "actions": "Jeśli partner korzysta z tego sposobu nadawania, przetestować jego przykładową etykietę PDF i termiczną."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-kartony-20261125",
+    "version": 1,
+    "at": "2026-11-27T15:32:53.649Z",
+    "data": {
+      "title": "easySales przekazuje przewoźnikowi wagę i wymiary nietypowej paczki",
+      "summary": "Po włączeniu opcji na koncie głównym pakujący może wpisać wagę i opcjonalnie wymiary jednorazowego kartonu. Osobno wprowadzono możliwość przypisania opakowań do kanału sprzedaży. Lista odpowiednich kartonów pojawia się także przy tworzeniu etykiety i przy zwrocie do nadawcy.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-25",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Zmiana funkcji",
+      "category": "Nadania i gabaryty",
+      "tags": "gabaryty, etykiety, zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "easySales · aktualizacja z 25 listopada",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Wpisz%20rozmiar%20nietypowego%20kartonu"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dane z pakowania mogą pomóc w doborze gabarytu. Sposób odwzorowania wymiarów na rozmiar skrytki zależy od integracji przewoźnika.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shipmondo-matkahuolto-20261126",
+    "version": 1,
+    "at": "2026-11-27T15:32:57.525Z",
+    "data": {
+      "title": "Shipmondo udostępnia fińskie nadania i zwroty przez Matkahuolto",
+      "summary": "Nadawca z własną umową Matkahuolto może w Shipmondo zamawiać przewozy krajowe w Finlandii, z wyłączeniem Wysp Alandzkich. Oferta obejmuje m.in. odbiór w punktach i automatach oraz zwroty. Kod umożliwia nadanie bez drukowania etykiety.",
+      "area": "Przegląd logistyki e-commerce",
+      "published": "2026-11-26",
+      "event": "",
+      "country": "Finlandia",
+      "operator": "Matkahuolto",
+      "platform": "Shipmondo",
+      "eventType": "Nowa integracja",
+      "category": "Dostawy do punktów i zwroty",
+      "tags": "automaty paczkowe, zwroty, kod nadania",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Shipmondo · integracja Matkahuolto",
+          "url": "https://shipmondo.com/product-news/new-carrier-matkahuolto-now-available-in-shipmondo/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. To przykład obsługi własnej umowy i nadania kodem na rynku fińskim. Może służyć do porównania ścieżki zwrotu.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-fynd-nshift-20261125",
+    "version": 1,
+    "at": "2026-11-27T15:33:03.126Z",
+    "data": {
+      "title": "Fynd i nShift zapowiadają współpracę przy dostawach dla brytyjskich sklepów",
+      "summary": "Fynd opisał współpracę z nShift na rynku brytyjskim. Ma ona połączyć wybór sposobu dostawy i obsługę zamówień w Fynd z usługami przewoźników w nShift.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-25",
+      "event": "",
+      "country": "Wielka Brytania",
+      "operator": "",
+      "platform": "Fynd, nShift",
+      "eventType": "Partnerstwo",
+      "category": "Integracje wieloprzewoźnikowe",
+      "tags": "wybór dostawy, integrator, obsługa zamówień",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Fynd · współpraca z nShift",
+          "url": "https://www.fynd.com/blog/fynd-partners-with-nshift-to-bring-carrier-choice-to-uk-retailers"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dla partnerów w Wielkiej Brytanii znaczenie ma lista przewoźników faktycznie dostępnych w konkretnym sklepie. Zakres dla Polski pozostaje niepotwierdzony.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-sellercloud-walmart-etykiety-20261123",
+    "version": 1,
+    "at": "2026-11-27T15:33:07.123Z",
+    "data": {
+      "title": "Sprzedawcy Walmart Marketplace mogą kupować etykiety w Sellercloud",
+      "summary": "W ramach programu Ship with Walmart sprzedawca może kupić etykietę bezpośrednio w Sellercloud, w którym obsługuje zamówienie.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-23",
+      "event": "",
+      "country": "USA",
+      "operator": "",
+      "platform": "Walmart Marketplace, Sellercloud",
+      "eventType": "Nowa integracja",
+      "category": "Etykiety marketplace",
+      "tags": "etykiety, marketplace, nadawanie",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Walmart Marketplace · Ship with Walmart",
+          "url": "https://marketplacelearn.walmart.com/releasenotes/ship-with-walmart-now-available-in-sellercloud"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Przykład przeniesienia zakupu etykiety marketplace do narzędzia sprzedawcy. Komunikat dotyczy programu Walmart.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-bagisto-wysylki-252-20261123",
+    "version": 1,
+    "at": "2026-11-27T15:33:10.889Z",
+    "data": {
+      "title": "Bagisto 2.5.2 usuwa blokadę wysyłki towarów bez śledzenia stanów",
+      "summary": "Wcześniej zamówienie produktu bez śledzenia zapasu mogło pozostać zablokowane na etapie wysyłki. Wersja 2.5.2 usuwa ten błąd. Lista krajów ustawiona dla kanału sprzedaży ma także zastosowanie do adresów i szacowania dostawy.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-23",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "Bagisto",
+      "eventType": "Poprawka oprogramowania",
+      "category": "Wysyłka zamówień",
+      "tags": "nadawanie, realizacja zamówień, dostępne kraje",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Bagisto · informacje o wydaniu 2.5.2",
+          "url": "https://bagisto.com/en/bagisto-v2-5-2-release-note/amp/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Znaczenie ma sposób obsługi stanów w danym sklepie. Przy zgłoszeniu zablokowanej wysyłki warto sprawdzić wersję sklepu i ustawienie produktu.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-onbuy-octopia-20261124",
+    "version": 1,
+    "at": "2026-11-27T15:33:15.465Z",
+    "data": {
+      "title": "Octopia rozszerza współpracę z OnBuy o kanały sprzedaży na dziewięciu rynkach",
+      "summary": "Zakwalifikowani sprzedawcy Octopia uzyskują przez jedną integrację dostęp do sieci OnBuy, easyShop i Comet obejmującej dziewięć rynków europejskich. Dostęp zależy od kwalifikacji sprzedawcy.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-24",
+      "event": "",
+      "country": "Europa",
+      "operator": "",
+      "platform": "OnBuy, Octopia, easyShop.com, Comet",
+      "eventType": "Rozszerzenie partnerstwa",
+      "category": "Sprzedaż transgraniczna",
+      "tags": "marketplace, cross-border, kanały sprzedaży",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "OnCommerce · partnerstwo z Octopia",
+          "url": "https://www.oncommerce.com/no/news/onbuy-and-octopia-expand-partnership/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Przy analizie kanału dla polskiego sprzedawcy trzeba osobno potwierdzić dopuszczenie jego konta, kierunek wysyłki i obsługiwanych przewoźników.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-envia-aktywacja-uslug-20261123",
+    "version": 1,
+    "at": "2026-11-27T15:33:21.425Z",
+    "data": {
+      "title": "Envia.com odróżnia wycenę od możliwości nadania przesyłki",
+      "summary": "W wycenie przesyłki krajowej przy usłudze dostępnej tylko do sprawdzenia ceny można wysłać prośbę o aktywację. Rozpatruje ją Envia.com. Przy aktywnej usłudze pozostaje możliwość wygenerowania etykiety.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-23",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "Envia.com",
+      "eventType": "Zmiana funkcji",
+      "category": "Dostępność usługi dostawy",
+      "tags": "wycena, aktywacja, etykiety",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Envia.com · aktywacja przewoźnika z poziomu wyceny",
+          "url": "https://envia.com/en-GB/features/boton-solicitar-servicio"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. W katalogu integracji warto rozróżniać widoczną wycenę i możliwość utworzenia przesyłki dla konkretnego konta.",
+      "actions": ""
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-ec8455ef3554d31f94df8818e981a186",
+    "version": 1,
+    "at": "2026-11-30T17:36:31.348Z",
+    "data": {
+      "title": "Allegro wydłuża prezentowany termin przy deklaracji wysyłki w 2 lub 3 dni",
+      "summary": "Allegro tymczasowo przestało uwzględniać wcześniejsze od deklaracji nadania. Klient widzi przy takich ofertach termin zgodny z deklaracją sprzedawcy lub dłuższy. Ustawienie objęło automatycznie wszystkich sprzedających i pozostanie poza ich kontrolą do początku 2027 r.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-30",
+      "event": "2026-11-30",
+      "country": "Polska",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Komunikat",
+      "category": "Czas dostawy",
+      "tags": "Allegro, Czas dostawy",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/tymczasowo-wlaczylismy-u-wszystkich-sprzedajacych-opcje-wylacz-dostawy-szybsze-niz-moja-deklaracja-nnPmKPKkZhX"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ pośredni dotyczy ofert z dostawą ORLEN Paczką, w których sprzedawca deklaruje wysyłkę w 2 lub 3 dni. Zmienia się termin widoczny przy zakupie. Komunikat nie wskazuje zmian w nadawaniu ani etykietach.",
+      "actions": "Działaj teraz. Opiekun sprzedaży marketplace może porównać czas deklarowany z realnymi nadaniami w sezonie. Skrócenie deklaracji ma sens tylko wtedy, gdy sklep może jej dotrzymać."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-9380ffe02b40c6b5748269af5db2fdfd",
+    "version": 1,
+    "at": "2026-11-30T17:36:35.380Z",
+    "data": {
+      "title": "Kalkulator Allegro Smart! uwzględnia międzynarodowy koszt dostawy",
+      "summary": "Dotychczas kalkulator opłat pokazywał koszty Smart! dla krajowych przesyłek z allegro.pl. Teraz uwzględnia również przesyłki międzynarodowe z innych rynków. Na wynik składają się rynek oferty, kraj nadania, wartość zamówienia i wybrana metoda.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "2026-11-27",
+      "country": "Polska i zagraniczne rynki Allegro",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Aktualizacja",
+      "category": "Koszt dostawy",
+      "tags": "Allegro, Koszt dostawy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/od-teraz-wygodnie-obliczysz-koszt-dostawy-smart-takze-dla-rynkow-zagranicznych-6Me25AWVxtM"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Narzędzie ułatwia polskim sprzedawcom oszacowanie kosztu ofert zagranicznych. Komunikat dotyczy kalkulatora i nie ogłasza nowych stawek ani nowej metody ORLEN Paczki.",
+      "actions": "Obserwuj. Przy wycenie nowego kierunku porównaj wynik dla rzeczywistej metody dostawy. Pominięty wcześniej komunikat z 27 listopada, godz. 10:00."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-127d6779f67f71db85bd78022a8b9b60",
+    "version": 1,
+    "at": "2026-11-30T17:36:39.318Z",
+    "data": {
+      "title": "IdoSell uruchamia zakupy w rozmowie. Wybór punktu wymaga potwierdzenia",
+      "summary": "W sklepie z Express Checkout klient może zatwierdzić zakup bez opuszczania rozmowy z asystentem. W pozostałych sklepach asystent przekazuje koszyk do standardowej finalizacji. Producent potwierdza obsługę zakupu i przesłanie zamówienia do sklepu.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-30",
+      "event": "2026-11-30",
+      "country": "Polska",
+      "operator": "",
+      "platform": "IdoSell",
+      "eventType": "Uruchomienie",
+      "category": "Wybór punktu",
+      "tags": "IdoSell, Wybór punktu",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "IdoSell",
+          "url": "https://www.idosell.com/pl/blog/agentic-checkout-w-idosell-zakupy-w-jednej-rozmowie-z-ai"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Możliwy wpływ dotyczy sklepów z włączoną finalizacją w rozmowie i dostawą do punktu. Brakuje potwierdzenia, jak klient wybiera punkt i jak identyfikator trafia do danych wysyłki. Samo uruchomienie nowego koszyka nie potwierdza integracji ORLEN Paczki.",
+      "actions": "Zaplanuj. Przed rekomendowaniem tej ścieżki zapytaj IdoSell, czy klient może wybrać lub zmienić punkt ORLEN Paczki w rozmowie i czy jego identyfikator trafia do zamówienia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-ed56fb74a40c9d6f6e9c73bd25224ed2",
+    "version": 1,
+    "at": "2026-11-30T17:36:42.806Z",
+    "data": {
+      "title": "Shopify w wersji 2027-01 rozróżnia sklep stacjonarny i miejsce odbioru",
+      "summary": "W interfejsie sklepu internetowego będzie można opcjonalnie wyświetlić lokalizacje sklepów stacjonarnych, również gdy nie wydają zamówień do odbioru. Domyślnie zapytanie o dostępność nadal zwraca tylko lokalizacje oferujące odbiór. Zmianę opisano dla wersji 2027-01.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Zapowiedź wersji",
+      "category": "Wybór punktu",
+      "tags": "Shopify, Wybór punktu",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Shopify",
+          "url": "https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dotyczy autorskich witryn, które włączą nowe kryterium. Odbiór w sklepie sprzedawcy to odrębna funkcja od wyboru automatu przewoźnika. Brak potwierdzonej potrzeby zmiany wtyczki ORLEN Paczki.",
+      "actions": "Obserwuj. Przy wdrożeniu nowego kryterium pokaż opcję odbioru tylko dla lokalizacji oznaczonej jako przyjmująca takie zamówienia. Dostępność funkcji dla konkretnego polskiego sklepu nie była testowana."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-18a065174802fce46307befa70de1ccf",
+    "version": 1,
+    "at": "2026-11-30T17:36:46.536Z",
+    "data": {
+      "title": "easySales przekazuje do UNAS osobne metody dla automatu, punktu i odbioru osobistego",
+      "summary": "Integracja pozwala przypisać osobną nazwę metody dostawy do zamówienia z odbiorem w automacie, punkcie partnerskim lub sklepie. Do UNAS trafia nazwa przypisana przez sprzedawcę dla danego rodzaju odbioru.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "2026-11-27",
+      "country": "Węgry / sklepy korzystające z integracji UNAS",
+      "operator": "",
+      "platform": "easySales / UNAS",
+      "eventType": "Aktualizacja",
+      "category": "Wybór punktu",
+      "tags": "easySales / UNAS, Wybór punktu",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=UNAS%3A%20mapowanie%20metody%20wysy%C5%82ki%20wed%C5%82ug%20rodzaju%20dostawy"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ na ORLEN Paczkę jest możliwy tylko wtedy, gdy dany sklep ma tę metodę i używa mapowania do dalszej obsługi nadania. Producent nie wymienia przewoźnika i nie potwierdza przekazywania identyfikatora punktu.",
+      "actions": "Działaj teraz dla aktywnego połączenia. Przed kolejną serią nadań porównaj na zamówieniu rodzaj odbioru, nazwę metody i dane miejsca odbioru. Dostępność połączenia dla sprzedawcy z Polski wymaga potwierdzenia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-ca4cb9b59b259ce859d05972d95fc683",
+    "version": 1,
+    "at": "2026-11-30T17:36:50.215Z",
+    "data": {
+      "title": "easySales pozwala odróżnić anulowanie przed wysyłką od zwrotu w eMAG",
+      "summary": "Domyślnie korekta faktury nadal nadaje zamówieniu status zwrotu. Po wyłączeniu nowej opcji integracja nada ten status tylko po opuszczeniu magazynu przez paczkę. Anulowanie przez eMAG przed wysyłką może zachować dotychczasowy status.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-30",
+      "event": "2026-11-30",
+      "country": "Rynki eMAG korzystające z integracji",
+      "operator": "",
+      "platform": "easySales / eMAG",
+      "eventType": "Aktualizacja",
+      "category": "Zwroty",
+      "tags": "easySales / eMAG, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=eMAG%3A%20status%20zam%C3%B3wienia%20zostaje%20po%20korekcie"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ pośredni tylko w sklepach, które na podstawie statusu automatycznie rozpoczynają proces zwrotu lub go rozliczają. Zmiana statusu w systemie nie potwierdza fizycznego nadania paczki zwrotnej.",
+      "actions": "Zaplanuj. Właściciel integracji eMAG powinien sprawdzić jedno anulowanie przed wysyłką i jeden zwrot po wysyłce przed zmianą domyślnej opcji. Źródło nie rozstrzyga warunków dostępu dla polskiego sprzedawcy."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-7932a39ff142eb43743c54dc8672e3dc",
+    "version": 1,
+    "at": "2026-11-30T17:36:53.794Z",
+    "data": {
+      "title": "easySales rozlicza wysyłkę i etykiety zwrotne w wyniku na zamówieniu",
+      "summary": "27 listopada do kalkulacji wyniku na zamówieniu dodano etykiety nadawcze, zwrotne i opłatę za pobranie. 30 listopada dodano taryfy zależne m.in. od kraju, przedziału wagowego i przewoźnika na wybranych marketplace’ach. Sklep może sprawdzić, której taryfy użyto.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-30",
+      "event": "2026-11-30",
+      "country": "Wiele rynków, dokumentacja polska",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Koszt dostawy",
+      "tags": "easySales, Koszt dostawy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Koszty%20wysy%C5%82ki%20wed%C5%82ug%20kraju%2C%20przewo%C5%BAnika%20i%20paczki"
+        },
+        {
+          "name": "easySales, wydanie z 27 listopada",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Koszt%20wysy%C5%82ki%20w%20zysku%20ka%C5%BCdego%20zam%C3%B3wienia"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Sprzedawca korzystający z easySales może dokładniej przypisywać koszt dostawy do zamówienia. Znaczenie dla ORLEN Paczki zależy od połączenia i stawek wpisanych w sklepie. Aktualizacja nie ustanawia nowego cennika przewoźnika.",
+      "actions": "Obserwuj. Gdy sklep sygnalizuje rozbieżność między szacowaną marżą a fakturą przewoźnika, sprawdź używaną taryfę, kraj i zakres wagowy."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-1c7e497425a8154dbb874d0938198cf4",
+    "version": 1,
+    "at": "2026-11-30T17:36:57.127Z",
+    "data": {
+      "title": "easySales umożliwia wydruk wariantu produktu na etykiecie wysyłkowej",
+      "summary": "W edytowalnym szablonie można osobno umieścić nazwę produktu i wariant wybrany przez klienta. Obecne szablony zachowują dotychczasowy wydruk.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "2026-11-27",
+      "country": "Wiele rynków, dokumentacja polska",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Etykiety",
+      "tags": "easySales, Etykiety",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Drukuj%20wybrany%20wariant%20na%20etykietach%20wysy%C5%82kowych"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Opcja przydaje się sklepom pakującym różne warianty produktu. Producent nie ogłasza zmiany formatu etykiety przewoźnika ani wymiarów kodów ORLEN Paczki.",
+      "actions": "Obserwuj. Przy korzystaniu z własnego szablonu oceń próbny wydruk przed zastosowaniem go przy pakowaniu."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-79c604a384ee390fe33ee27238b22fb0",
+    "version": 1,
+    "at": "2026-11-30T17:37:01.012Z",
+    "data": {
+      "title": "GAPLI automatycznie odczytuje listy przewozowe od hurtowni",
+      "summary": "W wersji 1.44.0 platforma opisała automatyczny odczyt listów przewozowych hurtowni. Moduł dostawców uwzględnia także pojemność jednej paczki, a wycena wysyłki sklepu obejmuje pełne kartony.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "2026-11-27",
+      "country": "Polska",
+      "operator": "",
+      "platform": "GAPLI",
+      "eventType": "Aktualizacja",
+      "category": "Śledzenie i nadanie",
+      "tags": "GAPLI, Śledzenie i nadanie",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "GAPLI",
+          "url": "https://gapli.com/aktualizacje#:~:text=Waybills%20from%20wholesalers%20read%20automatically"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dotyczy sklepów obsługujących wysyłkę z hurtowni. Nie ustalono przewoźników ani zakresu przekazywanych statusów. Wydanie nie potwierdza nowego uruchomienia ORLEN Paczki.",
+      "actions": "Obserwuj. W razie integracji sklepu zapytaj GAPLI, czy obsługuje odczyt numeru przesyłki ORLEN Paczki z dokumentu hurtowni."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-b5ae64415a5e270cab95b26b61017208",
+    "version": 1,
+    "at": "2026-11-30T17:37:04.333Z",
+    "data": {
+      "title": "FedEx rozszerza doręczenia przez austriacką pocztę dla wybranych paczek z Europy",
+      "summary": "FedEx rozszerza w listopadzie dotychczasową współpracę z Österreichische Post przy doręczaniu wybranych przesyłek do Austrii. Kwalifikacja zależy m.in. od masy, wymiarów i wartości. Miejscowa poczta może powiadomić odbiorcę i udostępnić własne punkty oraz opcje odbioru. Nadanie i śledzenie po stronie nadawcy pozostają bez zmian.",
+      "area": "Przegląd logistyki e-commerce",
+      "published": "2026-11-30",
+      "event": "",
+      "country": "Austria / nadania z Europy",
+      "operator": "FedEx / Österreichische Post",
+      "platform": "FedEx International Connect Plus",
+      "eventType": "Rozszerzenie usługi",
+      "category": "Doręczenie i punkty odbioru",
+      "tags": "FedEx International Connect Plus, Doręczenie i punkty odbioru",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "FedEx Österreich",
+          "url": "https://www.fedex.com/de-at/service-news.html#:~:text=Expansion%20of%20last-mile%20delivery%20with%20Post%20AG%20in%20Austria"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego bezpośredniego wpływu na ORLEN Paczkę. Dla sklepów wysyłających tą usługą istotna jest jakość adresu e-mail i numeru telefonu klienta. Komunikat obejmuje nadania z Europy, warunków konkretnej polskiej umowy nie sprawdzano.",
+      "actions": "Obserwuj. Przy pytaniach odbiorców sprawdź, kto obsługuje doręczenie i czy nadawca przekazał prawidłowe dane kontaktowe. FedEx nie podaje dokładnego dnia rozszerzenia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-swieta-20261217",
+    "version": 1,
+    "at": "2026-12-18T00:02:57.727Z",
+    "data": {
+      "title": "Allegro może pokazywać dostawę przed świętami do 23 grudnia dla automatów ORLEN Paczki",
+      "summary": "Od 18 grudnia Allegro wymaga deklaracji wysyłki natychmiast lub w jeden dzień. Przy przewozie krajowym w jeden dzień i widocznej godzinie nadania tego samego dnia termin dla Allegro Automat ORLEN Paczka i wskazanych One Box sięga 23 grudnia. Dla punktów odbioru granicą jest 22 grudnia.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-17",
+      "event": "2026-12-18",
+      "country": "Polska",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Aktualizacja",
+      "category": "Czas dostawy",
+      "tags": "Allegro, Czas dostawy",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/sprawdz-jak-bedziemy-wyswietlac-przewidywany-czas-dostawy-w-ostatnich-dniach-przed-swietami-jnVg2bqjeFn"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Bezpośredni wpływ na prezentację metod. Opóźnienia sklepu lub przewoźnika mogą wcześniej usunąć komunikat. Data dotyczy oznaczenia oferty, a nie gwarancji przewozu.",
+      "actions": "Działaj teraz. Sprawdź widoczność godziny nadania i oznaczenia na ofertach z automatem oraz punktem."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-poza-smart-20270111",
+    "version": 1,
+    "at": "2026-12-18T00:03:00.261Z",
+    "data": {
+      "title": "Poza Smart! maksymalna cena dostawy ORLEN Paczką wzrośnie z 10,49 do 10,99 zł",
+      "summary": "Dla automatu i punktu ORLEN Paczki oraz wybranych metod One Box i One Punkt sprzedawca może zmienić cenę od 28 grudnia. Klient zapłaci ją od razu. Rozliczenie według nowych stawek zacznie się 11 stycznia 2027. Allegro zapowiada automatyczną zmianę po 11 stycznia dla gotowych cenników bez wcześniejszej korekty.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-16",
+      "event": "2027-01-11",
+      "country": "Polska",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Zapowiedź",
+      "category": "Cenniki",
+      "tags": "Allegro, Cenniki",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/wkrotce-samodzielnie-zmienisz-maksymalne-stawki-za-dostawe-poza-smart-9geYDl25vtD"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Bezpośrednio dotyczy cen dla kupujących poza Smart! Sklep może wcześniej zmienić cenę niż wynikałoby z terminu rozliczeń.",
+      "actions": "Zaplanuj. Porównaj gotowy i własny cennik przed 28 grudnia. Po zmianie sprawdź cenę w koszyku."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-woo-1141-drafts",
+    "version": 1,
+    "at": "2026-12-18T00:03:02.467Z",
+    "data": {
+      "title": "WooCommerce 11.4.1 zmienia kolejność powiadomień o zamówieniu",
+      "summary": "Pierwsze stabilne wydanie serii 11.4 pomija robocze zapisy zamówienia w koszyku blokowym. Wcześniej aktualizacja mogła poprzedzać utworzenie zamówienia. Teraz pierwsze powiadomienie dotyczy jego utworzenia po wyjściu ze stanu roboczego.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-17",
+      "event": "2026-12-17",
+      "country": "Globalnie, także sklepy w Polsce",
+      "operator": "",
+      "platform": "WooCommerce",
+      "eventType": "Aktualizacja",
+      "category": "Statusy zamówień",
+      "tags": "WooCommerce, Statusy zamówień",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "WooCommerce",
+          "url": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/"
+        },
+        {
+          "name": "WooCommerce – szczegóły zmiany",
+          "url": "https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Ryzyko dotyczy integracji, które zapisują punkt lub inicjują import na podstawie wczesnej aktualizacji. Obsługa wyłącznie właściwych zamówień nie wymaga zmiany z tego powodu.",
+      "actions": "Działaj teraz. Przed aktualizacją sprawdź wybór punktu, nieudaną płatność i ponowienie zakupu. Oczekiwany wynik to jedno zamówienie z poprawnym punktem."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-grupy-20261207",
+    "version": 1,
+    "at": "2026-12-18T00:03:04.611Z",
+    "data": {
+      "title": "Koszyk Shopify może zwracać jednocześnie wysyłkę i odbiór osobisty",
+      "summary": "Od 7 grudnia wszystkie wersje interfejsu Storefront mogą zwracać kilka grup dostaw, także odbiór w sklepie. Wcześniej koszyk pokazywał jedynie grupy wysyłkowe.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-02",
+      "event": "2026-12-07",
+      "country": "Wszystkie wersje Storefront, także dla polskich wdrożeń",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Aktualizacja",
+      "category": "Wybór dostawy",
+      "tags": "Shopify, Wybór dostawy",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shopify",
+          "url": "https://shopify.dev/changelog/posts/cart-delivery-groups-can-include-a-pickup-group"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Tylko aplikacje odczytujące te grupy mogą błędnie przypisać metodę lub punkt do całego koszyka. Odbiór osobisty i automat przewoźnika wymagają rozróżnienia.",
+      "actions": "Działaj teraz. Przetestuj koszyk mieszany, jeśli aplikacja korzysta z cart.deliveryGroups i bierze pierwszą pozycję."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-catalog-20261204",
+    "version": 1,
+    "at": "2026-12-18T00:03:06.740Z",
+    "data": {
+      "title": "Shopify pokazuje szacowany koszt i termin dostawy w katalogu",
+      "summary": "Katalog może podać do dwóch propozycji dostawy dla wariantu fizycznego. Cena wymagająca wyceny przewoźnika może być pominięta. Ostateczne warunki wskazuje koszyk przy finalizacji.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-04",
+      "event": "",
+      "country": "Globalnie, dostępność dla konkretnego sklepu w Polsce niepotwierdzona",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Aktualizacja",
+      "category": "Koszt dostawy",
+      "tags": "Shopify, Koszt dostawy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Shopify",
+          "url": "https://shopify.dev/changelog/posts/catalog-api-returns-shipping-prices-and-delivery"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Tylko sklepy korzystające z danych katalogowych. Brak wyceny nie oznacza bezpłatnej dostawy ani niedostępności ORLEN Paczki.",
+      "actions": "Obserwuj. Przy porównywaniu cen sprawdzaj wynik dla tego samego kodu pocztowego w koszyku."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-of-20261216",
+    "version": 1,
+    "at": "2026-12-18T00:03:09.075Z",
+    "data": {
+      "title": "Zamówienia One Fulfillment omijają druk etykiety sprzedawcy",
+      "summary": "easySales rozpoznaje wysyłkę z magazynu Allegro, pomija kompletację i generowanie etykiety w sklepie oraz pokazuje numer śledzenia Allegro.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-16",
+      "event": "2026-12-16",
+      "country": "Polska",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Nadania",
+      "tags": "easySales, Nadania",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Zam%C3%B3wienia%20Allegro%20One%20Fulfillment%20obs%C5%82ugiwane%20automatycznie"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dla sklepów łączących własne nadania i magazyn Allegro brak etykiety w tej drugiej grupie jest oczekiwany. Ponowne ręczne nadanie grozi duplikatem.",
+      "actions": "Obserwuj. Przy zgłoszeniu sprawdź, kto realizuje wysyłkę."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-odbiorca-20261216",
+    "version": 1,
+    "at": "2026-12-18T00:03:11.240Z",
+    "data": {
+      "title": "Na etykiecie easySales drukuje firmę odbiorcy zamiast płatnika",
+      "summary": "Przy odrębnym płatniku i odbiorcy system pobiera nazwę firmy z danych odbiorcy faktury. Dla osoby prywatnej pomija firmę. Brak osobnego odbiorcy zachowuje wcześniejszy wydruk.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-16",
+      "event": "2026-12-16",
+      "country": "Polska",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Etykiety",
+      "tags": "easySales, Etykiety",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=W%C5%82a%C5%9Bciwa%20firma%20na%20Twoich%20etykietach%20wysy%C5%82kowych"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Możliwy wpływ na przesyłki firmowe tworzone przez easySales. Producent opisuje zmianę dla wszystkich kurierów. Osobnego wydruku ORLEN Paczki nie zweryfikowano.",
+      "actions": "Zaplanuj. Porównaj etykietę z danymi dostawy w zamówieniu z różnymi firmami."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-realizacja-20261217",
+    "version": 1,
+    "at": "2026-12-18T00:03:13.412Z",
+    "data": {
+      "title": "Status realizacji Shopify może uruchomić automatyzację w easySales",
+      "summary": "Obok statusu przesyłki widać teraz stan realizacji zamówienia w Shopify. Jego zmiana może uruchomić regułę zamykającą zamówienie w kanale sprzedaży.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-12-17",
+      "event": "2026-12-17",
+      "country": "Sklepy z połączeniem Shopify, polska dokumentacja",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Statusy",
+      "tags": "easySales, Statusy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "easySales",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Status%20realizacji%20z%20Shopify%20wraca%20do%20easySales"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dotyczy wyłącznie połączonych sklepów. Realizacja w sklepie sama nie potwierdza doręczenia przez przewoźnika.",
+      "actions": "Obserwuj. Przy konfiguracji sprawdź, który status kończy obsługę zamówienia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-inpost-swieta-20261209",
+    "version": 1,
+    "at": "2026-12-18T00:03:15.872Z",
+    "data": {
+      "title": "InPost podaje godziny graniczne dla dostawy przed świętami",
+      "summary": "Dla objętych gwarancją paczek do automatów i na adres InPost wskazuje 22 grudnia do 13.00, w wybranych strefach do 16.00. Liczy się nadanie przez sklep.",
+      "area": "Przegląd logistyki e-commerce",
+      "published": "2026-12-09",
+      "event": "2026-12-22",
+      "country": "Polska",
+      "operator": "InPost",
+      "platform": "InPost",
+      "eventType": "Zapowiedź",
+      "category": "Termin nadania",
+      "tags": "InPost, Termin nadania",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "InPost",
+          "url": "https://inpost.pl/aktualnosci-gwarancja-dostawy-przed-swietami-nadaj-przesylki-do-22-grudnia"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Punkt odniesienia dla obsługi klienta. Termin konkurenta nie stanowi deklaracji ORLEN Paczki.",
+      "actions": "Obserwuj. Przy porównaniu sprawdź strefę nadawcy i godzinę faktycznego nadania."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-dao-sendcloud-20261208",
+    "version": 1,
+    "at": "2026-12-18T00:03:18.055Z",
+    "data": {
+      "title": "Sendcloud testuje nadania z Danii i zwroty bez etykiety przez DAO",
+      "summary": "W wersji beta doszły dostawy do domu i punktów w Danii oraz zwroty z etykietą lub bez niej do 15 kg. Dostęp zależy od konfiguracji i umowy.",
+      "area": "Przegląd logistyki e-commerce",
+      "published": "2026-12-08",
+      "event": "",
+      "country": "Dania",
+      "operator": "DAO",
+      "platform": "Sendcloud",
+      "eventType": "Aktualizacja",
+      "category": "Zwroty",
+      "tags": "Sendcloud, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Sendcloud",
+          "url": "https://releaselog.sendcloud.com/announcements/ship-from-denmark-with-dao-beta"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Model do porównania przy zwrotach w Danii. Nie potwierdzono możliwości nadania z Polski ani powiązania z ORLEN Paczką.",
+      "actions": "Obserwuj. Śledź przejście z testów do powszechnej dostępności."
+    }
+  }
+]

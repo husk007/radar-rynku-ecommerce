@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "obs",
+    "id": "suus",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "Allegro wycofa metodę dostawy SUUS Logistics",
+      "summary": "Allegro zapowiedziało zakończenie obsługi metody Allegro SUUS Logistics od 30 grudnia.",
+      "published": "2026-11-25",
+      "event": "2026-12-30",
+      "country": "Polska",
+      "category": "Dostawy gabarytowe",
+      "tags": "marketplace, gabaryty",
+      "operator": "SUUS Logistics",
+      "platform": "Allegro",
+      "eventType": "Zmiana usługi",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "actions": "",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/od-30-grudnia-nie-skorzystasz-juz-z-metody-allegro-suus-logistics-9gekkwkM6uv"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "estimate",
+    "version": 0,
+    "at": "2026-11-26T23:20:31.829Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "title": "Allegro wyjaśnia sposób prezentacji czasu dostawy",
+      "summary": "Platforma opublikowała sprostowanie dotyczące informacji o przewidywanym czasie dostawy, które widzą kupujący.",
+      "published": "2026-11-25",
+      "event": "",
+      "country": "Polska",
+      "category": "Czas dostawy",
+      "tags": "marketplace, czas dostawy",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Komunikat",
+      "status": "Do weryfikacji",
+      "important": true,
+      "analysis": true,
+      "actions": "Sprawdzić, jak informacja jest prezentowana przy metodach ORLEN Paczka.",
+      "conclusions": "",
+      "sources": [
+        {
+          "name": "Allegro",
+          "url": "https://help.allegro.com/pl/sell/a/sprawdz-jak-wyswietlamy-kupujacym-informacje-o-przewidywanym-czasie-dostawy-oAb8dM20dHK"
+        }
+      ]
+    }
+  }
+]
