@@ -1386,5 +1386,707 @@
       "conclusions": "Ocena dla ORLEN Paczki. Model do porównania przy zwrotach w Danii. Nie potwierdzono możliwości nadania z Polski ani powiązania z ORLEN Paczką.",
       "actions": "Obserwuj. Śledź przejście z testów do powszechnej dostępności."
     }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-odbior-20261231",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Allegro przypomina o końcu odbiorów ORLEN Paczki o 15:00 w sylwestra",
+      "area": "Platformy e-commerce PL",
+      "summary": "31 grudnia pozostaje dniem roboczym. Stałe i jednorazowe podjazdy ORLEN Paczki kończą się do 15:00, InPost do 14:00, a w strefie D do 13:00. W weekend 2–3 stycznia przy deklaracji nadania w dniu zakupu Allegro pokaże wtorek zamiast poniedziałku. 23 grudnia platforma doprecyzowała, że wyjątek w ocenie terminowości 31 grudnia dotyczy przewoźników bez odbiorów.",
+      "published": "2026-12-21",
+      "event": "2026-12-31",
+      "country": "Polska",
+      "operator": "ORLEN Paczka, InPost",
+      "platform": "Allegro",
+      "eventType": "Zapowiedź",
+      "category": "Czas dostawy",
+      "tags": "Allegro, Czas dostawy",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro – godziny odbiorów i terminy weekendowe",
+          "url": "https://help.allegro.com/pl/sell/a/przewidywany-czas-dostawy-i-jakosc-sprzedazy-sprawdz-co-zmienimy-w-okresie-swiateczno-noworocznym-yPDMVKVEZSE"
+        },
+        {
+          "name": "Allegro – wyjątki dla przewoźników bez odbiorów, 23 grudnia",
+          "url": "https://help.allegro.com/pl/sell/a/przewidywany-czas-dostawy-i-jakosc-sprzedazy-w-sylwestra-aktualizacja-informacji-6MeyXeM78UG"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Bezpośredni wpływ na obietnicę dostawy. Sklep z późną godziną graniczną może przyjąć zamówienie po odjeździe kuriera i stracić punkty za terminowość.",
+      "actions": "Działaj teraz. Do 30 grudnia porównaj czwartkową godzinę zamówień z faktycznym podjazdem i odejmij czas pakowania."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-apaczka-taryfy-202701",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Apaczka zmieni ceny krajowych przesyłek ORLEN Paczki od 4 stycznia",
+      "area": "Platformy e-commerce PL",
+      "summary": "Zlecenia złożone przed zmianą zachowują dotychczasowe warunki. Nowe stawki obejmą GLS od 1 stycznia, a od 4 stycznia ORLEN Paczkę w kraju, wybrane usługi FedEx i palety Poczty Polskiej. Kwoty są dostępne w panelu klienta.",
+      "published": "2026-12-21",
+      "event": "2027-01-04",
+      "country": "Polska",
+      "operator": "ORLEN Paczka, GLS, FedEx, Poczta Polska",
+      "platform": "Apaczka",
+      "eventType": "Zapowiedź",
+      "category": "Cenniki",
+      "tags": "Apaczka, Cenniki",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Apaczka – terminy zmian według przewoźnika",
+          "url": "https://www.apaczka.pl/aktualnosci/aktualizacja-cennikow-od-stycznia-2027/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Bezpośrednio dotyczy zakupów przez Apaczkę. Sklep ze stałą ceną w koszyku może błędnie obliczyć dopłatę do przesyłki. Kierunek zmiany ceny zależy od cennika klienta i wymaga sprawdzenia.",
+      "actions": "Działaj teraz. Przed pierwszym zleceniem w nowej taryfie porównaj koszt reprezentatywnej paczki z ceną w sklepie."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-rest-dane-20270119",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shopify ograniczy dane odbiorcy w odpowiedziach dotyczących realizacji zamówień",
+      "area": "Platformy e-commerce PL",
+      "summary": "Od 19 stycznia 2027 r. Shopify zacznie stopniowo ukrywać imię i nazwisko, adres, telefon i adres poczty elektronicznej, jeśli aplikacja nie ma zgody na konkretne pola. Zasada znana z GraphQL obejmie wszystkie wersje interfejsu programistycznego REST Admin API w zakresie realizacji zamówień. Dotyczy również polskich sklepów korzystających z tych funkcji.",
+      "published": "2026-12-18",
+      "event": "2027-01-19",
+      "country": "Globalnie, w tym Polska",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Zapowiedź",
+      "category": "Uprawnienia",
+      "tags": "Shopify, Uprawnienia",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shopify – ograniczenia danych odbiorcy w realizacji zamówień",
+          "url": "https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields"
+        },
+        {
+          "name": "Shopify – terminy dotyczące instalacji i danych odbiorcy, 21 grudnia",
+          "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Możliwy wpływ, jeśli moduł pobiera stąd dane potrzebne do nadania ORLEN Paczki. Bez telefonu lub adresu może nie utworzyć przesyłki i etykiety. Aplikacje z kompletem wymaganych zgód zachowują dostęp.",
+      "actions": "Zaplanuj. Przed 19 stycznia potwierdź źródło wymaganych danych, sprawdź zgody i przetestuj odpowiedź z pominiętym polem."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-zwrot-przewoznik-20261222",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Allegro wskazuje przewoźnika wybranego w formularzu zwrotu",
+      "area": "Platformy e-commerce PL",
+      "summary": "Na liście i w szczegółach zwrotów pojawił się identyfikator przewoźnika wskazanego przez kupującego (shipment.carrierId). Wcześniej te odpowiedzi nie zawierały tego pola.",
+      "published": "2026-12-22",
+      "event": "",
+      "country": "Polska",
+      "operator": "",
+      "platform": "Allegro",
+      "eventType": "Aktualizacja",
+      "category": "Zwroty",
+      "tags": "Allegro, Zwroty",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Allegro – pole przewoźnika w obu zasobach zwrotów",
+          "url": "https://developer.allegro.pl/news/wroty-klienckie-dodalismy-pole-z-informacja-o-przewozniku-nnPonZze3TK"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Możliwy wpływ w systemach przypisujących zwroty do przewoźników. Wybór w formularzu nie potwierdza nadania paczki. Allegro nie podało w tym wpisie wartości dla ORLEN Paczki.",
+      "actions": "Zaplanuj. Przy najbliższym teście porównaj wybór w formularzu z danymi zwrotu i oddziel go od pierwszego skanu."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-custom-pauza-180-20261218",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shopify wstrzymuje dostęp aplikacji sklepu po 180 dniach bezczynności",
+      "area": "Platformy e-commerce PL",
+      "summary": "Własna aplikacja organizacji sprzedawcy w panelu deweloperskim pozostaje zainstalowana, ale po 180 dniach bez aktywności wywołania kończą się odmową dostępu (403). Reguła omija aplikacje publiczne i należące do partnerów.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Globalnie, w tym Polska",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Aktualizacja",
+      "category": "Dostęp do zamówień",
+      "tags": "Shopify, Dostęp do zamówień",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shopify – wstrzymanie i przywracanie dostępu",
+          "url": "https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Tylko sezonowe lub rezerwowe połączenie należące do sprzedawcy może przy wznowieniu pracy przestać pobierać zamówienia lub aktualizować statusy.",
+      "actions": "Obserwuj. Przed ponownym użyciem sprawdź stan aplikacji. Właściciel może przywrócić dostęp w panelu bez reinstalacji."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-zwroty-202701-klucz",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shopify pozwoli bezpiecznie ponowić żądanie zwrotu",
+      "area": "Platformy e-commerce PL",
+      "summary": "W wersji 2027-01 interfejsu GraphQL aplikacja może oznaczyć ponowienie tym samym kluczem. Po utracie odpowiedzi otrzyma poprzedni wynik, co chroni przed ponownym utworzeniem zwrotu lub zwrotem pieniędzy po raz drugi.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Globalnie, w tym Polska",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Zapowiedź",
+      "category": "Zwroty",
+      "tags": "Shopify, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shopify – ponawianie trzech operacji zwrotu",
+          "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla aplikacji obsługujących zwroty. Ochrona operacji w Shopify nie potwierdza ochrony przed powtórnym zamówieniem etykiety u przewoźnika.",
+      "actions": "Obserwuj. Przy przejściu na tę wersję sprawdź ponowienie po przerwaniu połączenia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-wix-profile-dostaw-20261227",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Wix dopuszcza produkcyjne zarządzanie profilami dostaw",
+      "area": "Platformy e-commerce PL",
+      "summary": "Wix zakończył etap testów interfejsu profili dostawy. Aplikacja może tworzyć profile i przypisywać do nich produkty, określając zasady wysyłki.",
+      "published": "2026-12-27",
+      "event": "",
+      "country": "Globalnie",
+      "operator": "",
+      "platform": "Wix",
+      "eventType": "Wdrożenie",
+      "category": "Konfiguracja dostawy",
+      "tags": "Wix, Konfiguracja dostawy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Wix – wydanie produkcyjne z 27 grudnia",
+          "url": "https://dev.wix.com/docs/changelog/#:~:text=Fully%20released%3A%20eCommerce%20Delivery%20Profiles%20API"
+        },
+        {
+          "name": "Wix – działanie profili dostawy",
+          "url": "https://dev.wix.com/docs/api-reference/business-solutions/e-commerce/shipping-delivery/delivery-profiles/introduction"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ pośredni tylko w sklepach automatyzujących przypisania. Produkt przypisany do złego profilu może nie pokazać oczekiwanej metody. Nie potwierdzono odrębnego wdrożenia dla polskich sprzedawców.",
+      "actions": "Obserwuj. Przy wdrożeniu porównaj metody w koszyku dla produktów z różnych profili."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-druk-20261222",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales może oznaczyć paczki po nieudanym drukowaniu etykiety",
+      "area": "Platformy e-commerce PL",
+      "summary": "Reakcja na błąd obejmuje teraz także wydruk, wcześniej dotyczyła m.in. utworzenia etykiety. Przy błędzie drukarki lub niezakończonym wydruku reguła może dodać oznaczenie albo zmienić status zamówienia.",
+      "published": "2026-12-22",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Etykiety",
+      "tags": "easySales, Etykiety",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Wychwytuj etykiety wysyłkowe, które się nie wydrukowały",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Wychwytuj%20etykiety%20wysy%C5%82kowe%2C%20kt%C3%B3re%20si%C4%99%20nie%20wydrukowa%C5%82y"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla sprzedawców korzystających z automatycznego druku. Samo utworzenie etykiety może ukryć brak wydruku i opóźnić przekazanie paczki.",
+      "actions": "Zaplanuj. Przy najbliższym teście drukarki sprawdź, czy paczka trafia na listę wyjątków bez ponownego nadania."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-olx-20261221",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales automatycznie importuje zamówienia z każdego połączenia OLX Polska",
+      "area": "Platformy e-commerce PL",
+      "summary": "Import zamówień działa teraz na każdym połączeniu z OLX Polska. Nie wymaga już włączenia opcji.",
+      "published": "2026-12-21",
+      "event": "",
+      "country": "Polska",
+      "operator": "",
+      "platform": "easySales / OLX Polska",
+      "eventType": "Aktualizacja",
+      "category": "Zamówienia",
+      "tags": "easySales, Zamówienia",
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – OLX Polska: zamówienia importowane na każdym połączeniu",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=OLX%20Polska%3A%20zam%C3%B3wienia%20importowane%20na%20ka%C5%BCdym%20po%C5%82%C4%85czeniu"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Jeśli zamówienia z OLX trafiają także inną drogą do reguły tworzącej przesyłki, ten sam zakup może dwukrotnie uruchomić nadanie. Nie potwierdzono zmiany metod dostawy OLX.",
+      "actions": "Działaj teraz. Przy dwóch ścieżkach importu sprawdź przed kolejną partią, ile zleceń wysyłki przypada na jeden numer zamówienia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-odmowy-20261229",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales łączy odmowę odbioru i zakończenie zwrotu z dalszą obsługą zamówienia",
+      "area": "Platformy e-commerce PL",
+      "summary": "Po ustawieniu własnego statusu odmowy system może wystawić korektę. Zakończenie zwrotu może teraz automatycznie zmienić status zamówienia źródłowego.",
+      "published": "2026-12-29",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Zwroty",
+      "tags": "easySales, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Automatyzacje dla odmów przyjęcia i zwrotów",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Automatyzacje%20dla%20odm%C3%B3w%20przyj%C4%99cia%20i%20zwrot%C3%B3w"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Warunkowo przy własnych regułach. Pomylenie nieodebrania przesyłki z odmową może wywołać nieuzasadnioną korektę. Brak potwierdzenia automatycznego rozpoznawania skanów ORLEN Paczki.",
+      "actions": "Obserwuj. Przed włączeniem porównaj odmowę, upływ czasu odbioru i zwykły zwrot."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-zwroty-20261223",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales umożliwia planowanie reguł dla otwartych zwrotów",
+      "area": "Platformy e-commerce PL",
+      "summary": "Harmonogramy znane z obsługi produktów obejmują teraz zwroty. Można je filtrować m.in. według wieku i statusu, a przed wykonaniem sprawdzić podgląd.",
+      "published": "2026-12-23",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Zwroty",
+      "tags": "easySales, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Zaplanowane automatyzacje dla Twoich zwrotów",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Zaplanowane%20automatyzacje%20dla%20Twoich%20zwrot%C3%B3w"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla sklepów rozliczających zwroty przewoźnika. Sam upływ czasu od zgłoszenia nie potwierdza fizycznego powrotu przesyłki.",
+      "actions": "Obserwuj. Przy wdrażaniu reguły sprawdź zwrot zgłoszony, ale nienadany."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-emag-20261224",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales włącza wysyłki z magazynu eMAG do głównego połączenia",
+      "area": "Platformy e-commerce PL",
+      "summary": "Sprzedawca może włączyć import zamówień wysyłanych przez eMAG w głównym połączeniu. Zamówienia mają osobne oznaczenie i nie zmniejszają stanu własnego magazynu. Usunięcie osobnego połączenia usuwa z easySales jego zamówienia i faktury.",
+      "published": "2026-12-24",
+      "event": "",
+      "country": "Rumunia, Węgry, Bułgaria",
+      "operator": "",
+      "platform": "easySales / eMAG",
+      "eventType": "Aktualizacja",
+      "category": "Realizacja zamówień",
+      "tags": "easySales, Realizacja zamówień",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Zamówienia realizowane przez eMAG w głównym połączeniu",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Zam%C3%B3wienia%20realizowane%20przez%20eMAG%20w%20g%C5%82%C3%B3wnym%20po%C5%82%C4%85czeniu"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio przy własnym eksporcie do wysyłki. Bez rozróżnienia wykonawcy sklep może zlecić dostawę zamówienia już realizowanego przez eMAG.",
+      "actions": "Obserwuj. Przed włączeniem użyj filtra wykonawcy i zabezpiecz historię starego połączenia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-speedy-20261221",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Allegro i Kaufland otrzymują numer DPD po przekazaniu paczki przez Speedy",
+      "area": "Platformy e-commerce PL",
+      "summary": "Przy przesyłkach zagranicznych przekazywanych przez Speedy do DPD integrator przesyła teraz obu platformom numer DPD wraz z nazwą tego przewoźnika.",
+      "published": "2026-12-21",
+      "event": "",
+      "country": "Przewozy międzynarodowe, kraje nieokreślone",
+      "operator": "Speedy, DPD",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Śledzenie",
+      "tags": "easySales, Śledzenie",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Speedy: śledzenie DPD dla zamówień zagranicznych",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Speedy%3A%20%C5%9Bledzenie%20DPD%20dla%20zam%C3%B3wie%C5%84%20zagranicznych"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na ORLEN Paczkę. Przykład pokazuje, jak uniknąć utraty śledzenia przy zmianie operatora na ostatnim odcinku.",
+      "actions": "Obserwuj zgodność numeru z przewoźnikiem po przekazaniu paczki."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-woo-uwagi-20261222",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales pozwala skierować uwagę dla kuriera do wybranego pola WooCommerce",
+      "area": "Platformy e-commerce PL",
+      "summary": "Najnowsza wtyczka pozwala wskazać, czy uwaga trafi do notatki klienta, pola dodatkowego czy prywatnej notatki zamówienia.",
+      "published": "2026-12-22",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Dane zamówienia",
+      "tags": "easySales, Dane zamówienia",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Wysyłaj wiadomości kupujących i notatki do WooCommerce",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Wysy%C5%82aj%20wiadomo%C5%9Bci%20kupuj%C4%85cych%20i%20notatki%20do%20WooCommerce"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ warunkowy. Moduł nadawczy może ominąć uwagę, jeśli odczytuje inne pole. Sam zapis w sklepie nie gwarantuje przekazania przewoźnikowi.",
+      "actions": "Obserwuj. Przy zmianie ustawień prześledź jedną instrukcję od zamówienia do nadania."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-presta-czas-20261218",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales wiąże tekst dostępności w PrestaShop z czasem przygotowania",
+      "area": "Platformy e-commerce PL",
+      "summary": "Po dodaniu reguł sklep może pokazać różne komunikaty w zależności od liczby dni potrzebnych na przygotowanie produktu. Dotychczasowy opis pozostaje do czasu konfiguracji.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Czas dostawy",
+      "tags": "easySales, Czas dostawy",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – PrestaShop: tekst dostępności według czasu przetwarzania",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=PrestaShop%3A%20tekst%20dost%C4%99pno%C5%9Bci%20wed%C5%82ug%20czasu%20przetwarzania"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Tylko w sklepach używających reguł. Pokazanie czasu przygotowania jako terminu odbioru pominie transport paczki.",
+      "actions": "Obserwuj. Porównaj komunikat na karcie produktu z datą w koszyku."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-formuly-20261218",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "easySales oblicza koszt i czas wysyłki według danych konkretnej oferty",
+      "area": "Platformy e-commerce PL",
+      "summary": "Formuły stosowane wcześniej przy cenach obejmują też koszt i czas wysyłki oraz wagę. Gdy brakuje wartości produktu, oferta zachowuje poprzednie dane.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Rumunia / rynki międzynarodowe",
+      "operator": "",
+      "platform": "easySales",
+      "eventType": "Aktualizacja",
+      "category": "Cenniki",
+      "tags": "easySales, Cenniki",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "easySales – Formuły w polach liczbowych ofert w przepływach",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Formu%C5%82y%20w%20polach%20liczbowych%20ofert%20w%20przep%C5%82ywach"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla sklepów przeliczających dostawę z danych produktu. Niepełne dane mogą pozostawić starą cenę po zmianie taryfy.",
+      "actions": "Obserwuj. Przy zmianie reguły porównaj oferty z wagą i bez niej."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-gapli-145-panel-etykiety",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "GAPLI usuwa problem pustych etykiet przy wydruku z panelu",
+      "area": "Platformy e-commerce PL",
+      "summary": "Wydanie 1.45.0 usuwa błąd pustych etykiet drukowanych z panelu. Producent usunął też nazwy produktów z etykiet.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Polska",
+      "operator": "",
+      "platform": "GAPLI",
+      "eventType": "Aktualizacja",
+      "category": "Etykiety",
+      "tags": "GAPLI, Etykiety",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "GAPLI – poprawki w 1.45.0",
+          "url": "https://gapli.com/aktualizacje#:~:text=Labels%3A%20no%20more%20empty%20labels%20when%20printing%20from%20the%20panel"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio tylko dla sklepów drukujących w tym panelu. Brak listy przewoźników objętych poprawką. Pusta etykieta uniemożliwia zeskanowanie paczki.",
+      "actions": "Obserwuj. Przy kolejnym zgłoszeniu sprawdź wersję oraz wydruk z panelu."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-gapli-145-dpd-koszt",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "GAPLI automatycznie nalicza dopłatę paliwową DPD",
+      "area": "Platformy e-commerce PL",
+      "summary": "W wersji 1.45.0 dla wysyłek na umowach GAPLI system dolicza paliwo automatycznie i pokazuje koszt zagraniczny brutto.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Polska",
+      "operator": "DPD",
+      "platform": "GAPLI",
+      "eventType": "Aktualizacja",
+      "category": "Cenniki",
+      "tags": "GAPLI, Cenniki",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "GAPLI – rozliczanie przesyłek DPD",
+          "url": "https://gapli.com/aktualizacje#:~:text=DPD%3A%20fuel%20surcharge%20charged%20automatically"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na ORLEN Paczkę. Sklep z własnym obliczeniem dopłaty DPD może ująć ją dwukrotnie.",
+      "actions": "Obserwuj sposób liczenia dopłaty przy porównaniu ofert przewoźników."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shipmondo-woo-pos-20261218",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shipmondo domyślnie pomija sprzedaż stacjonarną w nowych połączeniach WooCommerce",
+      "area": "Platformy e-commerce PL",
+      "summary": "Nowe połączenia odfiltrowują transakcje z kasy sklepowej. Istniejące wymagają ręcznego włączenia filtra. Zmiana obejmuje przyszłe importy i nie usuwa wcześniejszych zleceń.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Dania / rynki Shipmondo",
+      "operator": "",
+      "platform": "Shipmondo / WooCommerce",
+      "eventType": "Aktualizacja",
+      "category": "Import zamówień",
+      "tags": "Shipmondo / WooCommerce, Import zamówień",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shipmondo – filtrowanie zamówień stacjonarnych WooCommerce",
+          "url": "https://shipmondo.com/product-news/woocommerce-filter-out-pos-orders/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio, jeśli sklep przyjmuje przy kasie także zamówienia z późniejszą dostawą. Takie zakupy mogą ominąć kolejkę wysyłek. Dostępność dla polskiego konta wymaga potwierdzenia.",
+      "actions": "Obserwuj. Przy uruchomieniu połączenia sprawdź sprzedaż z kasy z wysyłką i bez niej."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-aftership-dane-etykieta-0730",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "AfterShip dodaje dane o pochodzeniu towaru przy tworzeniu etykiety",
+      "area": "Platformy e-commerce PL",
+      "summary": "Wersja 0.73.0 pozwala przekazać kod dokumentu i numer referencyjny oświadczenia w ramach unijnego rozporządzenia dotyczącego wylesiania (EUDR). Obsługa obejmuje FedEx, DHL, UPS, Landmark Global, DPD UK i Royal Mail.",
+      "published": "2026-12-23",
+      "event": "",
+      "country": "Unia Europejska / Wielka Brytania",
+      "operator": "FedEx, DHL, UPS, Landmark Global, DPD UK, Royal Mail",
+      "platform": "AfterShip",
+      "eventType": "Aktualizacja",
+      "category": "Etykiety",
+      "tags": "AfterShip, Etykiety",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "AfterShip Shipping – wersja 0.73.0, tworzenie etykiet",
+          "url": "https://www.aftership.com/docs/shipping/changelog#:~:text=v0.73.0%20(2026-12-23)"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Bez potwierdzonego wpływu na ORLEN Paczkę. Przy przekazywaniu dokumentów tym kanałem pominięcie pól może skutkować niepełnymi danymi. Zakres dla kont z Polski wymaga potwierdzenia.",
+      "actions": "Obserwuj obsługę pól u poszczególnych przewoźników."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-gls-hubbox-checkout-20261223",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "GLS Germany i HubBox udostępniają wybór punktu lub automatu w koszyku",
+      "area": "Przegląd logistyki e-commerce",
+      "summary": "Uczestniczące sklepy mogą pokazać przy zakupie ponad 140 tys. europejskich lokalizacji GLS. Oprogramowanie HubBox jest bezpłatne, dopóki sklep wysyła z GLS i spełnia kryteria programu. Dostęp sprzedawców z Polski wymaga potwierdzenia.",
+      "published": "2026-12-23",
+      "event": "",
+      "country": "Niemcy / Europa",
+      "operator": "GLS Germany",
+      "platform": "HubBox",
+      "eventType": "Partnerstwo",
+      "category": "Punkty odbioru",
+      "tags": "HubBox, Punkty odbioru",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "GLS Germany – warunki współpracy z HubBox",
+          "url": "https://newsroom.de.gls-group.com/news/gls-germany-und-hubbox-erweitern-die-lieferoptionen-im-checkout/s/ee5c2b53-f2c8-4fd1-a242-7be3fff8c6a8"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu bezpośredniego. Dla sklepów porównujących integracje liczy się koszt udostępnienia mapy oraz możliwość wskazania miejsca przed zapłatą.",
+      "actions": "Obserwuj warunki kwalifikacji polskich sklepów i listę obsługiwanych platform."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shipmondo-postnord-dk-20261221",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shipmondo wznawia nadania z Danii do Bahrajnu, Libanu i Kataru",
+      "area": "Przegląd logistyki e-commerce",
+      "summary": "Po wstrzymaniu w maju 2026 r. wróciła możliwość nadania przez PostNord Denmark na trzech trasach. Wymagana jest własna umowa z PostNord. Umowa pośrednika nie wystarcza.",
+      "published": "2026-12-21",
+      "event": "2026-12-21",
+      "country": "Dania",
+      "operator": "PostNord Denmark",
+      "platform": "Shipmondo",
+      "eventType": "Wznowienie usługi",
+      "category": "Wysyłka zagraniczna",
+      "tags": "Shipmondo, Wysyłka zagraniczna",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shipmondo – wznowione kierunki i dopuszczone umowy",
+          "url": "https://shipmondo.com/product-news/postnord-denmark-ship-to-bahrain-lebanon-and-qatar-again/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na ORLEN Paczkę. Sklep z Polski musiałby spełnić warunek nadawania z Danii i posiadać umowę. Brak potwierdzenia obsługi polskiego konta.",
+      "actions": "Obserwuj dostępność trasy według rodzaju umowy, aby uniknąć odrzuconych zleceń."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-parcellab-seel-20261222",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "parcelLab włącza zgłoszenia dotyczące chronionych przesyłek do portalu zwrotów",
+      "area": "Platformy e-commerce PL",
+      "summary": "Klient, który przy zakupie wybrał ochronę Seel, może zgłosić uszkodzenie, zaginięcie lub opóźnienie w tym samym miejscu co zwrot. Decyzję i wypłatę obsługuje Seel. Producent nie określił krajów ani dostępności dla polskich sklepów.",
+      "published": "2026-12-22",
+      "event": "",
+      "country": "",
+      "operator": "Seel",
+      "platform": "parcelLab",
+      "eventType": "Aktualizacja",
+      "category": "Reklamacje",
+      "tags": "parcelLab, Reklamacje",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "parcelLab – obsługa roszczeń Seel w portalu zwrotów",
+          "url": "https://parcellab.com/blog/whats-new-december-2026/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na ORLEN Paczkę. Sklep powinien rozróżnić zgłoszenie dotyczące ochrony od zwrotu wymagającego etykiety.",
+      "actions": "Obserwuj rozdzielenie roszczeń i fizycznych zwrotów w portalu."
+    }
   }
 ]

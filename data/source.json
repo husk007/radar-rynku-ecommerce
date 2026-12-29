@@ -471,5 +471,159 @@
       "url": "https://www.royalmail.com/international-incident-bulletin",
       "note": "Osobno sprawdzać aktualizację każdego kraju. Data na górze całego biuletynu nie ustala daty konkretnego zdarzenia."
     }
+  },
+  {
+    "kind": "source",
+    "id": "src-orlen-paczka",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "ORLEN Paczka",
+      "url": "https://www.orlenpaczka.pl/integracja-z-orlen-paczka/",
+      "note": "Oficjalne moduły sklepowe, etykiety, śledzenie i aktualizacje statusów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-apaczka",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "Apaczka",
+      "url": "https://www.apaczka.pl/aktualnosci/",
+      "note": "Komunikaty brokera o zmianach usług i taryf."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-allegro-dev",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "Allegro – portal dla programistów",
+      "url": "https://developer.allegro.pl/news",
+      "note": "Zmiany w przekazywaniu danych zamówień, nadań i zwrotów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-aftership-shipping",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "AfterShip Shipping",
+      "url": "https://www.aftership.com/docs/shipping/changelog",
+      "note": "Dziennik zmian obsługi przewoźników i etykiet."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-gls-germany",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "GLS Germany",
+      "url": "https://newsroom.de.gls-group.com/news/gls-germany-und-hubbox-erweitern-die-lieferoptionen-im-checkout/s/ee5c2b53-f2c8-4fd1-a242-7be3fff8c6a8",
+      "note": "Komunikat o partnerstwie z HubBox i odbiorze poza domem w Europie."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-wpdesk-orlen",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "WP Desk – ORLEN Paczka WooCommerce",
+      "url": "https://www.wpdesk.pl/docs/orlen-paczka-woocommerce-docs/changelog-paczka-ruchu-woocommerce/",
+      "note": "Historia zmian modułu, w tym dawnych wersji."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-prosta-paczka",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "Prosta Paczka",
+      "url": "https://prostapaczka.pl/aktualizacje/",
+      "note": "Wydania programu i zmiany w obsłudze przesyłek."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-atomstore",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "AtomStore",
+      "url": "https://www.atomstore.pl/integracja-z-orlen-paczka/",
+      "note": "Konfiguracja ORLEN Paczki w sklepie."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-powerhub",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "PowerHub",
+      "url": "https://powerhub.pl/integracje/orlen-paczka-polska/",
+      "note": "Zakres obsługi ORLEN Paczki w systemie zamówień."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-otto-market",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "OTTO Market",
+      "url": "https://api.otto.market/docs/changelog/",
+      "note": "Dziennik zmian integracji sprzedaży z niemieckim marketplace."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-commercetools",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "commercetools",
+      "url": "https://docs.commercetools.com/api/releases",
+      "note": "Zmiany w interfejsach koszyka i zamówień."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-whatnot",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "Whatnot",
+      "url": "https://developers.whatnot.com/changelog",
+      "note": "Historia zmian interfejsu dla partnerów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-starshipit",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "Starshipit",
+      "url": "https://feedback.starshipit.com/announcements",
+      "note": "Komunikaty produktowe dla nadawców przesyłek."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-enova365",
+    "at": "2026-12-29T07:06:26Z",
+    "version": 1,
+    "data": {
+      "title": "enova365",
+      "url": "https://enova.pl/moduly-systemu/integracje/kurierzy/",
+      "note": "Dokumentacja powiązań systemu z obsługą przesyłek."
+    }
   }
 ]

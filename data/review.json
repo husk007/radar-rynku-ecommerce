@@ -189,5 +189,126 @@
         }
       ]
     }
+  },
+  {
+    "kind": "review",
+    "id": "radar-okres-2026-12-29",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Dostawy i integracje e-commerce • 18–29 grudnia 2026",
+      "area": "Oba obszary",
+      "week": "2026-12-28",
+      "completed": "2026-12-29",
+      "summary": "Najkrócej\nOd 18 grudnia 2026, godz. 01:01:07 do 29 grudnia 2026, godz. 07:57:28 (Europe/Warsaw) potwierdzono 23 istotne zmiany. Trzy wymagają działania teraz, trzy warto zaplanować, a 17 pozostaje do obserwacji. 31 grudnia odbiory ORLEN Paczki kończą się najpóźniej o 15:00, a od 4 stycznia zmieni się koszt krajowych przesyłek przez Apaczkę. Od 19 stycznia brak odpowiednich uprawnień w Shopify może zablokować nadanie i utworzenie etykiety, a nieaktywna aplikacja własna może już dziś nie pobrać statusów. W sprawdzonych komunikatach nie znaleziono zapowiedzi przerwy w wyborze punktu ORLEN Paczki.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki\n\nSelmo Paczka pozwala skonfigurować ORLEN Paczkę bez osobnej umowy z przewoźnikiem i rozliczać etykiety z salda. Brakuje daty startu, pełnych warunków cenowych oraz potwierdzenia zmian w mapie, statusach i zwrotach. Aktualizacja opisu aplikacji Furgonetki w Shoperze z 21 grudnia również nie pozwala ustalić daty uruchomienia.\n\nCo wymaga decyzji lub działania\nPlatforma | Kogo dotyczy | Co może się stać | Zalecane działanie | Termin | Priorytet\nAllegro | Sklepy z wysyłką w czwartek | Paczka zostanie po odjeździe kuriera | Przesunąć godzinę graniczną | 30.12 | Działaj teraz\nApaczka | Sklepy ze stałą ceną dostawy | Różnica w koszcie | Porównać taryfy z koszykiem | Przed 1.01 dla GLS i 4.01 dla ORLEN Paczki | Działaj teraz\neasySales i OLX | Dwa kanały importu | Dwa nadania | Porównać numery zamówień | Przed kolejną wysyłką | Działaj teraz\nShopify | Aplikacje odczytujące dane odbiorcy | Brak danych do etykiety | Sprawdzić zgody i obsługę braków | Przed 19.01 | Zaplanuj\nAllegro | Systemy obsługi zwrotów | Błędne przypisanie zwrotu | Sprawdzić identyfikator przewoźnika | Najbliższy test | Zaplanuj\neasySales | Automatyczny druk | Paczka bez etykiety | Włączyć oznaczanie błędów | Najbliższy test druku | Zaplanuj\n\nWyjaśnienie zmian\nAllegro. 31 grudnia jest dniem roboczym. Wyjątek w ocenie terminowości dla przewoźników bez odbiorów nie obejmuje ORLEN Paczki. Dla ofert z weekendową wysyłką w dniu zakupu 2–3 stycznia platforma pokaże dostawę we wtorek zamiast w poniedziałek. W zwrotach pojawiła się informacja o przewoźniku wybranym przez kupującego.\nApaczka. O zastosowaniu nowych stawek decyduje dzień zlecenia. Publiczny komunikat podaje zakres, kwoty są dostępne po zalogowaniu.\nShopify. Ograniczenia danych odbiorcy obejmą także starszy interfejs realizacji zamówień. Po 180 dniach bezczynności Shopify zawiesza dostęp aplikacji własnych sprzedawcy. Wersja 2027-01 pozwoli ponowić operację zwrotu z tym samym kluczem bez podwójnego rozliczenia.\neasySales. Import z OLX Polska działa na każdym połączeniu. Błąd drukarki może oznaczyć zamówienie do poprawy. Kolejne zmiany dotyczą odmów odbioru i zwrotów, obsługi magazynu eMAG, śledzenia Speedy przez DPD, notatek w WooCommerce oraz prezentacji terminu i kosztu wysyłki.\nGAPLI poprawiło puste wydruki i rozliczanie dopłaty DPD. Wix udostępnił produkcyjne zarządzanie profilami dostaw. Shipmondo filtruje sprzedaż z kasy w nowych połączeniach WooCommerce. AfterShip rozszerzył dane etykiety, a parcelLab przyjmuje zgłoszenia dotyczące ochrony Seel w portalu zwrotów.\n\nLogistyka e-commerce — Polska + Europa\nNiemcy, 23 grudnia. GLS Germany i HubBox udostępniają wybór spośród ponad 140 tys. europejskich punktów i automatów przy zakupie. Ocena dla ORLEN Paczki. Warto obserwować, czy do programu bez opłat za oprogramowanie zakwalifikują się polskie sklepy.\nDania, 21 grudnia. Shipmondo ponownie obsługuje nadania PostNord do Bahrajnu, Libanu i Kataru wyłącznie na własnej umowie nadawcy. Ocena dla ORLEN Paczki. Przy porównywaniu zasięgu warto uwzględniać rodzaj umowy. Brak potwierdzonego wpływu na krajowe nadania.\n\nPozostałe obserwacje\nWcześniejsze zapowiedzi pozostają w kalendarzu. 30 grudnia Allegro wyłącza SUUS Logistics. Od 28 grudnia sprzedawcy mogą już zmienić maksymalną cenę dostawy ORLEN Paczką poza Smart! z 10,49 na 10,99 zł. Nowe rozliczenia na Allegro i stawki InPost zaczną obowiązywać 11 stycznia 2027. Te trzy wcześniejsze wpisy dołączono wyłącznie jako odniesienie. Shopify przypomniał też o terminie 1 stycznia, godz. 23:59 czasu wschodniego USA (2 stycznia, 05:59 w Polsce). Aplikacje publiczne bez wygasających tokenów dostępu w tle lub deklaracji dostępu do sieci stracą widoczność i możliwość nowych instalacji.\n\nZakres kontroli\nPrzegląd obejmuje zaległy okres od ostatniego zapisu, wraz z publikacjami z 18 grudnia. Kwerendy grupowe objęły 361 pozycji. Potwierdzone zmiany wymieniono powyżej. W wybranych materiałach bez dodatkowej zmiany dotyczącej dostaw sprawdzono m.in. SOTESHOP, ShopWired, OTTO Market, commercetools, Whatnot, Prosta Paczka, Sellasist, WooCommerce, PrestaShop, Sendcloud, Xentral, InPost, DPD, Pocztę Polską, Packetę i Evri. Materiały ORLEN Paczki, Apilo, AtomStore, PowerHub i Comarch e-Sklep opisują istniejące funkcje. Brak datowanego potwierdzenia nowego polskiego kanału sprzedaży z integracją dostaw. Shopify i easySales obsługują polski rynek. Dla easySales poza OLX Polska nie potwierdzono każdej funkcji na polskim koncie. Dostępność poszczególnych funkcji zagranicznych zależy od konta i umowy, a dla pozostałych krajów wymaga potwierdzenia.\n\nKontrola częściowa. Do nadrobienia w pierwszej kolejności pozostają aktualne komunikaty ERLI, EmpikPlace, Decathlon, Media Expert, MediaMarkt, Amazon.pl, Kaufland i eBay, starsze wersje Magento oraz PrestaShop, Base, Sello NX, xSale, EasyUploader, platformy regionalne i systemy wysyłkowe. W WP Desk brakuje daty wydania 5.8.12, w UPS daty publikacji taryfy, a w Royal Mail potwierdzenia, co zmieniła ostatnia aktualizacja dotycząca Włoch. Dla pozostałych pozycji katalogu objętych tylko wyszukiwaniem nie potwierdzono braku zmian.",
+      "conclusions": "Ocena dla ORLEN Paczki\nNajbliższe ryzyko to obietnica nadania po ostatnim odbiorze. Na koszt dostawy przez Apaczkę i rozliczenia Allegro wpływają dwa osobne cenniki. Przy weryfikacji zwrotów wybór przewoźnika w formularzu nie zastępuje potwierdzenia przyjęcia paczki.\n\nPytania do IT lub dostawców\n• Do opiekuna aplikacji Shopify. Czy moduł pobiera telefon lub adres odbiorcy z danych realizacji zamówienia i czy ma zgody na wszystkie wymagane pola? Od tego zależy możliwość nadania od 19 stycznia.\n• Do integratora OLX. Czy zakup o tym samym identyfikatorze z dwóch połączeń może wygenerować dwa zlecenia? Chodzi o uniknięcie podwójnego nadania.\n• Do Allegro. Jaki identyfikator zwraca formularz przy wyborze ORLEN Paczki, jeśli taka opcja jest dostępna? Pozwoli to prawidłowo przypisać zwrot.\n• Do Selmo. Z jaką datą i w jakim zakresie udostępniono sprzedawcom wybór punktu ORLEN Paczki w Selmo Paczce? Odpowiedź pozwoli ustalić moment wdrożenia.",
+      "actions": "Plan działań\n1. Opiekun sprzedaży na Allegro do 30 grudnia potwierdza, że czas na spakowanie mieści się przed rzeczywistym odbiorem.\n2. Opiekun rozliczeń przed 1 i 4 stycznia porównuje koszt zlecenia i stawkę w koszyku dla właściwych usług Apaczki.\n3. Administrator easySales przed następną partią OLX sprawdza jedno nadanie na zamówienie, a podczas testu druku potwierdza widoczność błędów.\n4. Zespół integracji Shopify przed 19 stycznia dokumentuje wymagane zgody i wynik próby nadania przy braku pola.\n5. Zespół zwrotów podczas kolejnego testu Allegro potwierdza przewoźnika w danych zwrotu i osobne zdarzenie fizycznego nadania.",
+      "items": [
+        {
+          "id": "market-allegro-odbior-20261231",
+          "title": "Allegro przypomina o końcu odbiorów ORLEN Paczki o 15:00 w sylwestra"
+        },
+        {
+          "id": "market-apaczka-taryfy-202701",
+          "title": "Apaczka zmieni ceny krajowych przesyłek ORLEN Paczki od 4 stycznia"
+        },
+        {
+          "id": "market-shopify-rest-dane-20270119",
+          "title": "Shopify ograniczy dane odbiorcy w odpowiedziach dotyczących realizacji zamówień"
+        },
+        {
+          "id": "market-allegro-zwrot-przewoznik-20261222",
+          "title": "Allegro wskazuje przewoźnika wybranego w formularzu zwrotu"
+        },
+        {
+          "id": "market-shopify-custom-pauza-180-20261218",
+          "title": "Shopify wstrzymuje dostęp aplikacji sklepu po 180 dniach bezczynności"
+        },
+        {
+          "id": "market-shopify-zwroty-202701-klucz",
+          "title": "Shopify pozwoli bezpiecznie ponowić żądanie zwrotu"
+        },
+        {
+          "id": "market-wix-profile-dostaw-20261227",
+          "title": "Wix dopuszcza produkcyjne zarządzanie profilami dostaw"
+        },
+        {
+          "id": "market-easysales-druk-20261222",
+          "title": "easySales może oznaczyć paczki po nieudanym drukowaniu etykiety"
+        },
+        {
+          "id": "market-easysales-olx-20261221",
+          "title": "easySales automatycznie importuje zamówienia z każdego połączenia OLX Polska"
+        },
+        {
+          "id": "market-easysales-odmowy-20261229",
+          "title": "easySales łączy odmowę odbioru i zakończenie zwrotu z dalszą obsługą zamówienia"
+        },
+        {
+          "id": "market-easysales-zwroty-20261223",
+          "title": "easySales umożliwia planowanie reguł dla otwartych zwrotów"
+        },
+        {
+          "id": "market-easysales-emag-20261224",
+          "title": "easySales włącza wysyłki z magazynu eMAG do głównego połączenia"
+        },
+        {
+          "id": "market-easysales-speedy-20261221",
+          "title": "Allegro i Kaufland otrzymują numer DPD po przekazaniu paczki przez Speedy"
+        },
+        {
+          "id": "market-easysales-woo-uwagi-20261222",
+          "title": "easySales pozwala skierować uwagę dla kuriera do wybranego pola WooCommerce"
+        },
+        {
+          "id": "market-easysales-presta-czas-20261218",
+          "title": "easySales wiąże tekst dostępności w PrestaShop z czasem przygotowania"
+        },
+        {
+          "id": "market-easysales-formuly-20261218",
+          "title": "easySales oblicza koszt i czas wysyłki według danych konkretnej oferty"
+        },
+        {
+          "id": "market-gapli-145-panel-etykiety",
+          "title": "GAPLI usuwa problem pustych etykiet przy wydruku z panelu"
+        },
+        {
+          "id": "market-gapli-145-dpd-koszt",
+          "title": "GAPLI automatycznie nalicza dopłatę paliwową DPD"
+        },
+        {
+          "id": "market-shipmondo-woo-pos-20261218",
+          "title": "Shipmondo domyślnie pomija sprzedaż stacjonarną w nowych połączeniach WooCommerce"
+        },
+        {
+          "id": "market-aftership-dane-etykieta-0730",
+          "title": "AfterShip dodaje dane o pochodzeniu towaru przy tworzeniu etykiety"
+        },
+        {
+          "id": "market-gls-hubbox-checkout-20261223",
+          "title": "GLS Germany i HubBox udostępniają wybór punktu lub automatu w koszyku"
+        },
+        {
+          "id": "market-shipmondo-postnord-dk-20261221",
+          "title": "Shipmondo wznawia nadania z Danii do Bahrajnu, Libanu i Kataru"
+        },
+        {
+          "id": "market-parcellab-seel-20261222",
+          "title": "parcelLab włącza zgłoszenia dotyczące chronionych przesyłek do portalu zwrotów"
+        },
+        {
+          "id": "suus",
+          "title": "Allegro wycofa metodę dostawy SUUS Logistics"
+        },
+        {
+          "id": "price",
+          "title": "Nowe stawki InPost dla przesyłek Allegro"
+        },
+        {
+          "id": "market-allegro-poza-smart-20270111",
+          "title": "Poza Smart! maksymalna cena dostawy ORLEN Paczką wzrośnie z 10,49 do 10,99 zł"
+        }
+      ]
+    }
   }
 ]
