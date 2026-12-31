@@ -625,5 +625,181 @@
       "url": "https://enova.pl/moduly-systemu/integracje/kurierzy/",
       "note": "Dokumentacja powiązań systemu z obsługą przesyłek."
     }
+  },
+  {
+    "kind": "source",
+    "id": "src-inpost-integracje",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "InPost Group – zmiany integracji",
+      "url": "https://developers.inpost-group.com/changelog",
+      "note": "Aktualizacje nadawania przesyłek i mapy punktów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-amazon-sp-api",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Amazon – interfejs dla sprzedawców",
+      "url": "https://developer-docs.amazon.com/sp-api/changelog",
+      "note": "Dziennik zmian obsługi zamówień i śledzenia. Zakres rynków zależy od komunikatu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-kaufland-api",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Kaufland Global Marketplace",
+      "url": "https://sellerapi.kaufland.com/?page=releaselog",
+      "note": "Wydania interfejsu sprzedawcy, w tym wysyłka, zamówienia i zwroty."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-bigcommerce",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "BigCommerce",
+      "url": "https://developer.bigcommerce.com/release-notes",
+      "note": "Zmiany koszyka, zwrotów i powiadomień o zamówieniach."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-webflow",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Webflow",
+      "url": "https://developers.webflow.com/data/changelog",
+      "note": "Dziennik zmian interfejsów Webflow, w tym sklepów internetowych."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-shippo",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Shippo",
+      "url": "https://docs.goshippo.com/api-concepts/api-change-log",
+      "note": "Zmiany w interfejsie dla integracji dostaw."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-adobe-commerce",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Adobe Commerce",
+      "url": "https://experienceleague.adobe.com/docs/commerce-operations/release/lifecycle-policy.html",
+      "note": "Terminy wsparcia poszczególnych wydań Adobe Commerce i zależności."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-shopamine",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Shopamine",
+      "url": "https://www.shopamine.com/support/changelog",
+      "note": "Dziennik zmian i zapowiedzi. Daty wdrożeń wymagają odróżnienia od planów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-commentsold",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "CommentSold",
+      "url": "https://help.commentsold.com/hc/en-us/articles/43229534257556-CommentSold-Release-Train",
+      "note": "Oficjalne zestawienia zmian w sprzedaży przez media społecznościowe."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-poczta-polska",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Poczta Polska – biuro prasowe",
+      "url": "https://media.poczta-polska.pl/releases",
+      "note": "Informacje o usługach paczkowych, partnerstwach i zmianach operacyjnych."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-seven-senders",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Seven Senders – dostępność usług",
+      "url": "https://status.sevensenders.com/",
+      "note": "Zdarzenia operacyjne. Zakres wpływu należy ustalać z komunikatu dla konkretnej usługi."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-shoper-przesylki",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Shoper Przesyłki",
+      "url": "https://www.shoper.pl/learn/artykul/jak-tworzyc-formy-dostawy-w-usludze-shoper-przesylki",
+      "note": "Ustawienia dostaw i przewoźników w polskiej wersji sklepu."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-packeta-cz",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Zásilkovna – Czechy",
+      "url": "https://www.zasilkovna.cz/blog",
+      "note": "Czeskie komunikaty operatora dla sklepów internetowych."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-erli",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "ERLI – centrum pomocy",
+      "url": "https://pomoc.erli.pl/centrum-pomocy/",
+      "note": "Dokumentacja dla sprzedawców i integratorów oraz obsługa wysyłek."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-dhl-ecommerce-pl",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "DHL eCommerce Polska",
+      "url": "https://www.dhl.com/pl-pl/parcel/about-dhl-parcel/news.html",
+      "note": "Harmonogramy pracy, zmiany nadawania i doręczeń."
+    }
+  },
+  {
+    "id": "src-empikplace-salony",
+    "kind": "source",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "EmpikPlace – dostawy do salonów",
+      "url": "https://www.pomoc.empikplace.com/portal/pl/kb/articles/dostawy-do-salonow-empik",
+      "note": "Nadawanie przesyłek do salonów przez integrację lub panel sprzedawcy."
+    }
   }
 ]

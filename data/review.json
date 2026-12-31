@@ -310,5 +310,46 @@
         }
       ]
     }
+  },
+  {
+    "kind": "review",
+    "id": "radar-okres-2026-12-31",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "title": "Dostawy i integracje e-commerce • 29–31 grudnia 2026",
+      "area": "Oba obszary",
+      "week": "2026-12-28",
+      "completed": "2026-12-31",
+      "summary": "Najkrócej\nOd 29 grudnia 2026, godz. 07:57:28 do 31 grudnia 2026, godz. 07:56:31 (Europe/Warsaw) potwierdzono 3 istotne zmiany. Działaj teraz – 0, zaplanuj – 1, obserwuj – 2. Przy aktualizacji WooCommerce warto sprawdzić, czy po zmianie metody dostawy sklep zapisuje właściwy punkt odbioru. W przejrzanych komunikatach nie ma potwierdzenia przerwy w nadawaniu ORLEN Paczki, wyborze punktów, drukowaniu etykiet ani pobieraniu statusów.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki\n\nCo wymaga decyzji lub działania\nPlatforma | Kogo dotyczy | Co może się stać | Zalecane działanie | Termin | Priorytet\nWooCommerce | Sklepy z blokową finalizacją i wspólną obsługą wyboru punktu | Po przełączeniu metody może pozostać poprzedni punkt | Porównać punkt w koszyku i zamówieniu po ponowieniu płatności | Przy wdrożeniu 11.4.2 | Zaplanuj\n\nWyjaśnienie zmian\nWooCommerce • 29 grudnia • wydanie 11.4.2\nProducent poprawił przekazywanie ustawień odbioru osobistego na stronę zamówienia i wzmocnił kontrolę równoczesnych prób płatności. Aktualizacja obejmuje bazę danych. Ocena dla ORLEN Paczki. Odbiór osobisty w sklepie jest odrębną funkcją. Test ma znaczenie, jeśli wtyczka wykorzystuje ten sam mechanizm wyboru lub wspólne dane formularza. Wersja jest dostępna także dla sklepów w Polsce.\n\neasySales • Węgry • komunikat z 31 grudnia\nSprzedawca z własną umową FÁMA Futár i dostępem do interfejsu programistycznego może teraz tworzyć etykiety z zamówień lub automatycznie. System przesyła kwotę pobrania w forintach i pobiera status doręczenia. Odbiór zamawia się przy zamknięciu partii. Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu. Warto obserwować, czy operator udostępni usługę z odbiorem w Polsce. Dostępność umowy dla polskich sprzedawców pozostaje niepotwierdzona.\n\nLogistyka e-commerce — Polska + Europa\nAllegro • sprzedaż z Polski do innych państw Unii Europejskiej\n30 grudnia Allegro wyjaśniło, jak stosować uproszczenie obowiązujące od 26 grudnia. Uprawnieni sprzedawcy z UE wprowadzający na dany zagraniczny rynek mniej niż tonę opakowań rocznie mogą samodzielnie dopełniać formalności, które wcześniej wymagały przedstawiciela. Zawieszenie obowiązku przewidziano do 1 stycznia 2032 r. Nadal trzeba rejestrować się, podawać numery rozszerzonej odpowiedzialności producenta, raportować i rozliczać opłaty. Ocena dla ORLEN Paczki. Zmiana dotyczy formalności sklepu. Warto obserwować zasady krajowe i odróżniać masę opakowania od wagi całej paczki.\n\nPozostałe obserwacje\nWcześniejsze terminy, poza liczbą nowych zmian. Dziś na Allegro odbiory ORLEN Paczki kończą się najpóźniej o 15:00. Od 4 stycznia 2027 r. Apaczka zmienia krajowy cennik ORLEN Paczki. Od 19 stycznia Shopify zacznie ograniczać dostęp do danych odbiorcy aplikacjom bez wymaganych uprawnień. Szczegóły i źródła są w trzech wcześniejszych wpisach poniżej.\n\nZakres kontroli\nNowe ustalenia dotyczą WooCommerce, easySales i Allegro. W sprawdzonych dziennikach zmian lub komunikatach Shopify, Wix, BigCommerce, Webflow, Adobe Commerce 2.4.7, PrestaShop, SOTESHOP, Base, Prostej Paczki, Shippo, Shipmondo, AfterShip, Kaufland, Amazon i eBay nie znaleziono kolejnej istotnej zmiany dla dostaw. Kontrola operatorów objęła m.in. materiały ORLEN Paczki, InPost, DHL eCommerce Polska, DPD, Poczty Polskiej, Packety, FedEx, Evri i Royal Mail.\n\nSprawdzono także instrukcje Selmo Paczki, Apilo, Sellasist, Shoper, AtomStore, Comarch e-Sklep, Furgonetki i EmpikPlace. Selmo opisuje wybór punktu na mapie, etykiety i statusy. Brakuje daty nowego wdrożenia oraz potwierdzenia zmian opłat i zwrotów. W Seven Senders komunikat o pracach 30 grudnia nie określa wpływu na nadania. Nie potwierdzono nowej polskiej platformy ani zmiany właściciela wpływającej w tym okresie na dostawę.\n\nKontrola częściowa. Wyszukiwanie objęło 361 pozycji katalogu. Do nadrobienia pozostają datowane komunikaty ERLI, EmpikPlace, Decathlon, Media Expert, MediaMarkt, Sello NX, EasyUploader, xSale, starszych linii Magento i PrestaShop oraz pełne informacje o usługach UPS, GLS i Mondial Relay. Dla pozostałych pozycji sprawdzonych wyłącznie przez wyszukiwanie, w tym regionalnych kanałów sprzedaży, systemów zarządzania zamówieniami i zwrotami, brak zmian pozostaje niepotwierdzony.",
+      "conclusions": "Ocena dla ORLEN Paczki\nW WooCommerce najważniejsza jest zgodność punktu zapisanego po płatności z ostatnim wyborem kupującego. Błędne przypisanie może skierować paczkę do innej lokalizacji. Nie stwierdzono takiego błędu w oficjalnym komunikacie.\n\nPytanie do zespołu integracji WooCommerce\nCzy w blokowej finalizacji zakupu moduł ORLEN Paczki korzysta z danych odbioru osobistego WooCommerce i czy po ponowieniu płatności zapisuje ostatni wybrany punkt? Odpowiedź określi zakres testu wydania 11.4.2.",
+      "actions": "Plan działań\nOpiekun wtyczki WooCommerce i tester integracji przy aktualizacji do 11.4.2 sprawdzają przejście z odbioru osobistego na ORLEN Paczkę oraz ponowienie płatności. Wynik pozytywny oznacza zgodność metody i identyfikatora punktu w koszyku oraz w zamówieniu przekazanym do nadania.",
+      "items": [
+        {
+          "id": "market-woo-1142-odbior-20261229",
+          "title": "WooCommerce 11.4.2 poprawia przekazywanie ustawień odbioru osobistego w koszyku blokowym"
+        },
+        {
+          "id": "market-easysales-fama-futar-hu-20261231",
+          "title": "easySales udostępnia etykiety, pobrania i statusy FÁMA Futár na Węgrzech"
+        },
+        {
+          "id": "market-allegro-epr-opakowania-20261230",
+          "title": "Allegro wyjaśnia, kiedy sklep może sam rozliczać opakowania na innym rynku UE"
+        },
+        {
+          "id": "market-allegro-odbior-20261231",
+          "title": "Allegro przypomina o końcu odbiorów ORLEN Paczki o 15:00 w sylwestra"
+        },
+        {
+          "id": "market-apaczka-taryfy-202701",
+          "title": "Apaczka zmieni ceny krajowych przesyłek ORLEN Paczki od 4 stycznia"
+        },
+        {
+          "id": "market-shopify-rest-dane-20270119",
+          "title": "Shopify ograniczy dane odbiorcy w odpowiedziach dotyczących realizacji zamówień"
+        }
+      ]
+    }
   }
 ]

@@ -2088,5 +2088,107 @@
       "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na ORLEN Paczkę. Sklep powinien rozróżnić zgłoszenie dotyczące ochrony od zwrotu wymagającego etykiety.",
       "actions": "Obserwuj rozdzielenie roszczeń i fizycznych zwrotów w portalu."
     }
+  },
+  {
+    "kind": "obs",
+    "id": "market-woo-1142-odbior-20261229",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "status": "Zweryfikowana",
+      "analysis": true,
+      "important": true,
+      "operator": "",
+      "title": "WooCommerce 11.4.2 poprawia przekazywanie ustawień odbioru osobistego w koszyku blokowym",
+      "summary": "29 grudnia WooCommerce wydał aktualizację zabezpieczeń wymagającą także aktualizacji bazy danych. W bloku finalizacji zamówienia zmienił sposób przekazywania ustawień odbioru osobistego do strony. Wzmocnił również kontrolę zamówienia przed płatnością i przy nakładających się próbach zapłaty.",
+      "published": "2026-12-29",
+      "event": "2026-12-29",
+      "country": "Globalnie, w tym Polska",
+      "platform": "WooCommerce",
+      "eventType": "Wydanie",
+      "category": "Wybór dostawy",
+      "tags": "WooCommerce, 11.4.2, odbiór osobisty, finalizacja zamówienia",
+      "sources": [
+        {
+          "name": "WooCommerce – wydanie 11.4.2, sekcja Checkout and payments",
+          "url": "https://developer.woocommerce.com/2026/12/29/woocommerce-11-4-2/"
+        },
+        {
+          "name": "WooCommerce – zasady wyboru lokalizacji w bloku odbioru osobistego",
+          "url": "https://woocommerce.com/document/woocommerce-store-editing/customizing-cart-and-checkout/checkout-block/woocommerce-blocks-local-pickup/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ możliwy tylko wtedy, gdy moduł korzysta z mechanizmu odbioru osobistego lub współdzieli z nim stan formularza. Ryzykiem jest zapisanie niewłaściwego punktu po zmianie metody dostawy. Producent nie zgłasza awarii mapy ORLEN Paczki.",
+      "actions": "Zaplanuj przy aktualizacji. W sklepie z blokową finalizacją przełącz odbiór osobisty na ORLEN Paczkę, wybierz punkt i ponów płatność testową. Porównaj metodę i numer punktu w zamówieniu z wyborem w koszyku."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-easysales-fama-futar-hu-20261231",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "area": "Platformy e-commerce PL",
+      "status": "Zweryfikowana",
+      "analysis": true,
+      "important": false,
+      "operator": "FÁMA Futár",
+      "title": "easySales udostępnia etykiety, pobrania i statusy FÁMA Futár na Węgrzech",
+      "summary": "31 grudnia easySales opisał działające połączenie z FÁMA Futár. Etykietę dla dostawy na Węgrzech można teraz utworzyć z zamówienia lub reguły automatycznej. Kwota pobrania trafia do przewoźnika w forintach, a status wraca do zamówienia. Po przygotowaniu paczek sprzedawca zamyka partię i zamawia odbiór. Potrzebuje własnej umowy z dostępem do interfejsu programistycznego (API).",
+      "published": "2026-12-31",
+      "event": "",
+      "country": "Węgry",
+      "platform": "easySales",
+      "eventType": "Uruchomienie integracji",
+      "category": "Nadanie i śledzenie",
+      "tags": "Węgry, easySales, FÁMA Futár, etykiety, pobranie, statusy",
+      "sources": [
+        {
+          "name": "easySales – Wysyłaj z FÁMA Futár na Węgrzech, 31 grudnia",
+          "url": "https://easy-sales.com/pl/changelog#:~:text=Wysy%C5%82aj%20z%20F%C3%81MA%20Fut%C3%A1r%20na%20W%C4%99grzech"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu. Polski sprzedawca nie powinien zakładać, że obsługa doręczeń na Węgrzech obejmuje odbiór w Polsce. Producent nie potwierdził dostępności umowy dla firm z Polski ani taryf.",
+      "actions": "Obserwuj warunki odbioru. Przy porównywaniu usług rozróżnij utworzenie etykiety i zamówienie podjazdu. Bez zamknięcia partii odbiór może pozostać niezlecony."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-epr-opakowania-20261230",
+    "version": 1,
+    "at": "2026-12-31T07:03:04Z",
+    "data": {
+      "area": "Przegląd logistyki e-commerce",
+      "status": "Zweryfikowana",
+      "analysis": true,
+      "important": false,
+      "operator": "",
+      "title": "Allegro wyjaśnia, kiedy sklep może sam rozliczać opakowania na innym rynku UE",
+      "summary": "30 grudnia Allegro wyjaśniło sprzedawcom skutki rozporządzenia UE 2026/2859. Od 26 grudnia 2026 r. do 1 stycznia 2032 r. zawieszono obowiązek wyznaczania przedstawiciela dla objętych przepisami producentów z Unii Europejskiej wprowadzających w danym innym państwie członkowskim mniej niż tonę opakowań w roku kalendarzowym. Limit liczy się osobno dla każdego kraju. Allegro nadal wymaga podania numerów rozszerzonej odpowiedzialności producenta (EPR). Pozostają obowiązki raportowania i wnoszenia opłat.",
+      "published": "2026-12-30",
+      "event": "2026-12-26",
+      "country": "Polska / Unia Europejska",
+      "platform": "Allegro",
+      "eventType": "Wyjaśnienie przepisów",
+      "category": "Sprzedaż zagraniczna",
+      "tags": "Allegro, opakowania, EPR, sprzedaż zagraniczna",
+      "sources": [
+        {
+          "name": "Allegro – obowiązki sprzedawców po zmianie zasad EPR, 30 grudnia",
+          "url": "https://help.allegro.com/pl/sell/a/uproszczenia-w-epr-zmiany-dotyczace-upowaznionego-przedstawiciela-6MenyRrL3h3"
+        },
+        {
+          "name": "Komisja Europejska – zakres zwolnienia i termin wejścia w życie",
+          "url": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en"
+        },
+        {
+          "name": "Rozporządzenie (UE) 2026/2859 – art. 1 i 2, Dziennik Urzędowy UE z 23 grudnia",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Uproszczenie może obniżyć koszty obsługi mniejszych sklepów z Polski sprzedających za granicę. Nie ma potwierdzonego wpływu na nadanie lub etykietę. Waga całej przesyłki nie zastępuje masy opakowań w rozliczeniu.",
+      "actions": "Obserwuj wymogi kraju docelowego. Przy ocenie progu oddziel masę opakowań według kraju i roku. Pominięcie rejestracji lub opłat na podstawie samego zwolnienia z przedstawicielstwa grozi błędnym rozliczeniem."
+    }
   }
 ]
