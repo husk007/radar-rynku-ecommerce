@@ -801,5 +801,82 @@
       "url": "https://www.pomoc.empikplace.com/portal/pl/kb/articles/dostawy-do-salonow-empik",
       "note": "Nadawanie przesyłek do salonów przez integrację lub panel sprzedawcy."
     }
+  },
+  {
+    "kind": "source",
+    "id": "src-uokik-koncentracje-poczta-orlen",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "UOKiK – Poczta Polska i ORLEN Paczka",
+      "url": "https://uokik.gov.pl/bip/poczta-polska-sa",
+      "note": "Karta postępowania dotyczącego kontroli nad ORLEN Paczką, wraz z historią aktualizacji."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-wpvital-orlen",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "WPVital – ORLEN Paczka dla WooCommerce",
+      "url": "https://wpvital.pl/docs/wpvital-orlen-paczka/",
+      "note": "Konfiguracja modułu, mapa punktów, nadawanie, etykiety, śledzenie i zmiany w wydaniach."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-elektroniczny-nadawca",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "Poczta Polska – Elektroniczny Nadawca",
+      "url": "https://e-nadawca.poczta-polska.pl/",
+      "note": "Komunikaty dla nadawców, oznaczenia przesyłek i wymagania dla etykiet."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-ups-polska-stawki",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "UPS Polska – przewodniki po usługach i stawkach",
+      "url": "https://www.ups.com/pl/pl/support/shipping-support/shipping-costs-rates",
+      "note": "Daty zmian opłat i warunków świadczenia usług w Polsce."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-shopify-wydania",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "Shopify – bieżące wydania i zmiany interfejsów",
+      "url": "https://shopify.dev/changelog",
+      "note": "Chronologiczny wykaz zmian dla aplikacji, w tym dostaw, zwrotów i dostępu do danych."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-fedex-pl-track",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "FedEx Polska – migracja śledzenia",
+      "url": "https://developer.fedex.com/api/pl-pl/announcements/fedex_web_services_migrate_Nov16.html",
+      "note": "Harmonogram zmian usług śledzenia oraz instrukcje dla integratorów."
+    }
+  },
+  {
+    "kind": "source",
+    "id": "src-avocado-shipping",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "title": "AvocadoSoft – AVOCADO Shipping",
+      "url": "https://avocadosoft.pl/nowa-wersja-avocado-shipping-3-50/",
+      "note": "Historia zmian obsługi przewoźników i identyfikatorów punktów odbioru. Wydanie 3.50 dotyczy m.in. ORLEN Paczki."
+    }
   }
 ]

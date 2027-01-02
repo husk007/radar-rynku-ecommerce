@@ -351,5 +351,66 @@
         }
       ]
     }
+  },
+  {
+    "kind": "review",
+    "id": "radar-okres-2027-01-02",
+    "version": 1,
+    "at": "2027-01-02T07:07:31Z",
+    "data": {
+      "title": "Dostawy i integracje e-commerce • 31 grudnia 2026 – 2 stycznia 2027",
+      "area": "Oba obszary",
+      "week": "2026-12-28",
+      "completed": "2027-01-02",
+      "summary": "Najkrócej\nOd 31 grudnia 2026, godz. 07:56:31 do 2 stycznia 2027, godz. 08:01:14 (Europe/Warsaw) potwierdzono 8 zmian, w tym 2 przejścia od zapowiedzi do stabilnego wydania. Działaj teraz – 2, zaplanuj – 2, obserwuj – 4. Po zmianie wersji Shopify błędny filtr czasu może pominąć część zamówień do nadania ORLEN Paczką. W sprawdzonych komunikatach nie ma potwierdzenia przerwy w wyborze punktu, drukowaniu etykiet ani pobieraniu statusów ORLEN Paczki.\n\nNowe integracje z ORLEN Paczką\nNie znaleziono nowych, oficjalnie potwierdzonych uruchomień ORLEN Paczki\n\nCo wymaga decyzji lub działania\nPlatforma | Kogo dotyczy | Co może się stać | Zalecane działanie | Termin | Priorytet\nPoczta Polska | Nadawcy paczek zagranicznych | Odmowa przyjęcia paczki z numerem CP | Sprawdzić nową nalepkę i początek numeru FP | Przed kolejnym nadaniem | Działaj teraz\nAllegro XL SUUS | Sklepy wysyłające duże towary | Niedoszacowanie kosztu lub przekroczenie limitu | Skorygować kalkulację i limit palety | Przed kolejnym zleceniem | Działaj teraz\nShopify | Cykliczny import zamówień | Luka w kolejce nadań | Przetestować dwa kolejne pobrania | Przed przejściem na 2027-01 | Zaplanuj\nShopify | Sklepy z lokalnymi cenami dostawy | Inna stawka w koszyku niż w aplikacji | Porównać adresy w strefie i poza nią | Przed aktywacją stref | Zaplanuj\n\nWyjaśnienie zmian\nAllegro, Polska. Od 1 stycznia opłata za XL SUUS poza Smart! wzrosła ze 119,99 do 159,99 zł. Na palecie przemysłowej można teraz nadać do 750 zamiast 1000 kg. To odrębna metoda od wycofanej usługi SUUS. Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na przesyłki do punktów.\n\nShopify, Kanada i rynki międzynarodowe. Od 1 stycznia wersja 2027-01 interfejsu programistycznego (API) jest stabilna. Dla polskich sklepów znaczenie ma wersja używana przez aplikację i dostępność funkcji na koncie.\n• Import zamówień. Wcześniej Shopify różnie interpretował czas w zależności od rodzaju danych. Teraz czas bez ułamka oznacza pełną sekundę. Jeśli oba pobrania ją wykluczą, zamówienie ominie wysyłkę.\n• Ceny lokalne. Stawka dla obszaru określonego kodami pocztowymi lub odległością zastępuje stawkę nadrzędną. Starsze aplikacje mogą nie widzieć obszaru. Wdrożenie jest etapowe, bez potwierdzonej daty dla wszystkich polskich sklepów.\n• Opakowanie. Przy komplecie wymiarów Shopify może wybrać najmniejsze pasujące opakowanie dla kilku produktów i wykorzystać je do wyceny. Bez danych obowiązuje poprzedni sposób doboru.\n• Dwie wcześniejsze zapowiedzi są już dostępne w stabilnej wersji. Sklep może osobno sprawdzić, czy placówka wydaje zamówienia, a aplikacja może oznaczyć ponowioną operację zwrotu tym samym kluczem, aby uniknąć duplikatu.\nOcena dla ORLEN Paczki. Import i ceny mogą wpłynąć na nadanie lub koszt tylko w opisanych konfiguracjach. Obserwuj dobór opakowań, odbiór w sklepie i zwroty. Shopify nie potwierdza automatycznego doboru skrytki ani ochrony przed ponownym zamówieniem etykiety u przewoźnika.\n\nLogistyka e-commerce — Polska + Europa\nPolska, 31 grudnia. Urząd Ochrony Konkurencji i Konsumentów (UOKiK) odnotował zakończenie postępowania dotyczącego przejęcia kontroli nad ORLEN Paczką przez Pocztę Polską. Karta sprawy podaje numer decyzji DKK-307/2026. Ocena dla ORLEN Paczki. Sprawa dotyczy spółki bezpośrednio. Do potwierdzenia pozostają treść decyzji i finalizacja transakcji. Obserwuj komunikaty stron o obsłudze punktów i przesyłek.\nPolska, 1 stycznia. Weszły w życie ogłoszone 16 grudnia wymogi Poczty Polskiej dla zagranicznych paczek pocztowych. Zmieniły się wzór nalepki i początek numeru z CP na FP. Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na krajowe nadania. W systemach obsługujących obu przewoźników warto sprawdzić regułę numeracji wyłącznie dla tej usługi pocztowej.\n\nPozostałe obserwacje\nWcześniejsze terminy pozostają istotne. 4 stycznia zmienia się cennik krajowy ORLEN Paczki w Apaczce, 11 stycznia zmienią się rozliczenia Allegro poza Smart!, a od 19 stycznia Shopify stopniowo ograniczy dostęp do danych odbiorcy w starszym interfejsie obsługi wysyłek. Źródła są w powiązanych wpisach.\n\nZakres kontroli\nZmiany dotyczą Allegro, Shopify, Poczty Polskiej i postępowania UOKiK. W przejrzanych wydaniach i komunikatach WooCommerce, PrestaShop, Adobe Commerce 2.4.7, Wix, SOTESHOP, Webflow, easySales, GAPLI, Prostej Paczki, Shippo, Sendcloud, AfterShip, commercetools, Amazon, OTTO i Kaufland nie znaleziono dodatkowych istotnych zmian. Sprawdzono też dostępne komunikaty ORLEN Paczki, InPost, DHL eCommerce Polska, DPD, Packety, UPS Polska, Evri i Royal Mail.\n\nSelmo opisuje wybór punktu ORLEN Paczki na mapie i generowanie etykiet z salda. Brak datowanego potwierdzenia zmian pośrednictwa, zwrotów, statusów lub kosztów. Sprawdzono też instrukcje Apilo, Sello NX, Sellasist, Shoper, AtomStore, Comarch e-Sklep, PowerHub i WPVital. Nie potwierdzono nowego uruchomienia ani wejścia nowej platformy na polski rynek.\n\nKontrola częściowa. Wyszukiwanie objęło 361 pozycji. Do nadrobienia w pierwszej kolejności są datowane zmiany ERLI, EmpikPlace, Decathlon, Media Expert, MediaMarkt, EasyUploader, Eengine, xSale, Base, IdoSell, dawnych wersji Magento i PrestaShop oraz pełne komunikaty GLS, FedEx i Mondial Relay. Pozostałe kanały regionalne, systemy obsługi zamówień, wysyłek i zwrotów objęte jedynie wyszukiwaniem wymagają dalszej weryfikacji. Nie potwierdzono dla nich braku zmian ani dostępności dla polskich sprzedawców.",
+      "conclusions": "Ocena dla ORLEN Paczki\nNajpierw warto ustalić, czy sklep korzysta z czasowego importu zamówień lub lokalnych stawek Shopify. Sama decyzja administracyjna nie daje podstaw do zmiany map, etykiet ani połączeń z przewoźnikiem.\n\nPytania do IT lub dostawców\n• Do zespołu integracji Shopify, żeby wykluczyć utratę nadań. Czy każde zamówienie z ostatniej sekundy jednego pobrania pojawia się dokładnie raz po połączeniu wyników obu pobrań?\n• Do dostawcy modułu stawek, żeby wykluczyć różnicę w koszyku. Czy przy aktywnej strefie lokalnej aplikacja odczytuje tę samą cenę ORLEN Paczki, którą widzi klient?",
+      "actions": "Plan działań\n1. Zespół wysyłek sklepu – przed kolejnym nadaniem zagranicznej paczki pocztowej potwierdzić poprawną nalepkę FP i odczyt numeru w śledzeniu.\n2. Opiekun sprzedaży na Allegro – przed kolejnym zleceniem XL potwierdzić wycenę poza Smart! i odrzucanie palet przemysłowych ponad 750 kg.\n3. Zespół integracji Shopify – przed aktualizacją do 2027-01 sprawdzić import na granicy dwóch pobrań. Wynik to jeden wpis do nadania dla każdego zamówienia.\n4. Administrator sklepu Shopify – przed uruchomieniem strefy potwierdzić zgodność metody i ceny dla dwóch adresów po przeciwnych stronach granicy.",
+      "items": [
+        {
+          "id": "market-allegro-xl-suus-20270101",
+          "title": "Allegro XL SUUS kosztuje o 40 zł więcej poza Smart! i ma niższy limit wagi na palecie przemysłowej"
+        },
+        {
+          "id": "market-shopify-strefy-stawki-20270101",
+          "title": "Shopify pozwala zastąpić stawkę dostawy według kodu pocztowego lub odległości"
+        },
+        {
+          "id": "market-shopify-okna-zamowien-202701",
+          "title": "Shopify ujednolica granice czasowe przy pobieraniu zamówień"
+        },
+        {
+          "id": "market-shopify-opakowanie-202701",
+          "title": "Shopify dobiera opakowanie dla kilku produktów na podstawie ich wymiarów po spakowaniu"
+        },
+        {
+          "id": "market-poczta-zagranica-fp-20270101",
+          "title": "Poczta Polska wymaga nowych etykiet z numerem FP na paczki zagraniczne"
+        },
+        {
+          "id": "market-uokik-dkk-307-2026-orlen-paczka",
+          "title": "UOKiK zakończył postępowanie dotyczące przejęcia kontroli nad ORLEN Paczką przez Pocztę Polską"
+        },
+        {
+          "id": "market-ed56fb74a40c9d6f6e9c73bd25224ed2",
+          "title": "Shopify w wersji 2027-01 rozróżnia sklep stacjonarny i miejsce odbioru"
+        },
+        {
+          "id": "market-shopify-zwroty-202701-klucz",
+          "title": "Shopify pozwoli bezpiecznie ponowić żądanie zwrotu"
+        },
+        {
+          "id": "market-apaczka-taryfy-202701",
+          "title": "Apaczka zmieni ceny krajowych przesyłek ORLEN Paczki od 4 stycznia"
+        },
+        {
+          "id": "market-allegro-poza-smart-20270111",
+          "title": "Poza Smart! maksymalna cena dostawy ORLEN Paczką wzrośnie z 10,49 do 10,99 zł"
+        },
+        {
+          "id": "market-shopify-rest-dane-20270119",
+          "title": "Shopify ograniczy dane odbiorcy w odpowiedziach dotyczących realizacji zamówień"
+        }
+      ]
+    }
   }
 ]

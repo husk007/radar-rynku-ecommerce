@@ -872,18 +872,18 @@
   {
     "kind": "obs",
     "id": "market-ed56fb74a40c9d6f6e9c73bd25224ed2",
-    "version": 1,
-    "at": "2026-11-30T17:36:42.806Z",
+    "version": 2,
+    "at": "2027-01-02T07:07:31Z",
     "data": {
       "title": "Shopify w wersji 2027-01 rozróżnia sklep stacjonarny i miejsce odbioru",
-      "summary": "W interfejsie sklepu internetowego będzie można opcjonalnie wyświetlić lokalizacje sklepów stacjonarnych, również gdy nie wydają zamówień do odbioru. Domyślnie zapytanie o dostępność nadal zwraca tylko lokalizacje oferujące odbiór. Zmianę opisano dla wersji 2027-01.",
+      "summary": "W interfejsie sklepu internetowego będzie można opcjonalnie wyświetlić lokalizacje sklepów stacjonarnych, również gdy nie wydają zamówień do odbioru. Domyślnie zapytanie o dostępność nadal zwraca tylko lokalizacje oferujące odbiór. Zmianę opisano dla wersji 2027-01.\n\n1 stycznia 2027 – Sklepy mogą korzystać z obu filtrów w stabilnej wersji 2027-01. Sama obecność towaru w placówce nie oznacza, że klient może tam odebrać zamówienie.",
       "area": "Platformy e-commerce PL",
       "published": "2026-11-27",
-      "event": "",
+      "event": "2027-01-01",
       "country": "Wiele rynków",
       "operator": "",
       "platform": "Shopify",
-      "eventType": "Zapowiedź wersji",
+      "eventType": "Wydanie stabilne",
       "category": "Wybór punktu",
       "tags": "Shopify, Wybór punktu",
       "status": "Zweryfikowana",
@@ -893,6 +893,18 @@
         {
           "name": "Shopify",
           "url": "https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true"
+        },
+        {
+          "name": "Shopify – zmiany w stabilnym wydaniu 2027-01",
+          "url": "https://shopify.dev/changelog/release-notes/2027-01"
+        },
+        {
+          "name": "Shopify – dostępność w sklepie i odbiór osobisty",
+          "url": "https://shopify.dev/docs/api/storefront/2027-01/objects/ProductVariant"
+        },
+        {
+          "name": "Shopify – daty udostępnienia stabilnych wersji interfejsu",
+          "url": "https://shopify.dev/docs/api/usage/versioning"
         }
       ],
       "conclusions": "Ocena dla ORLEN Paczki. Dotyczy autorskich witryn, które włączą nowe kryterium. Odbiór w sklepie sprzedawcy to odrębna funkcja od wyboru automatu przewoźnika. Brak potwierdzonej potrzeby zmiany wtyczki ORLEN Paczki.",
@@ -1548,18 +1560,18 @@
   {
     "kind": "obs",
     "id": "market-shopify-zwroty-202701-klucz",
-    "version": 1,
-    "at": "2026-12-29T07:06:26Z",
+    "version": 2,
+    "at": "2027-01-02T07:07:31Z",
     "data": {
       "title": "Shopify pozwoli bezpiecznie ponowić żądanie zwrotu",
       "area": "Platformy e-commerce PL",
-      "summary": "W wersji 2027-01 interfejsu GraphQL aplikacja może oznaczyć ponowienie tym samym kluczem. Po utracie odpowiedzi otrzyma poprzedni wynik, co chroni przed ponownym utworzeniem zwrotu lub zwrotem pieniędzy po raz drugi.",
+      "summary": "W wersji 2027-01 interfejsu GraphQL aplikacja może oznaczyć ponowienie tym samym kluczem. Po utracie odpowiedzi otrzyma poprzedni wynik, co chroni przed ponownym utworzeniem zwrotu lub zwrotem pieniędzy po raz drugi.\n\n1 stycznia 2027 – W stabilnej wersji 2027-01 aplikacja może teraz użyć opcjonalnego klucza przy zgłoszeniu, utworzeniu i przetworzeniu zwrotu. Dla ponowienia tej samej operacji trzeba zachować ten sam klucz.",
       "published": "2026-12-18",
-      "event": "",
+      "event": "2027-01-01",
       "country": "Globalnie, w tym Polska",
       "operator": "",
       "platform": "Shopify",
-      "eventType": "Zapowiedź",
+      "eventType": "Wydanie stabilne",
       "category": "Zwroty",
       "tags": "Shopify, Zwroty",
       "status": "Zweryfikowana",
@@ -1569,6 +1581,22 @@
         {
           "name": "Shopify – ponawianie trzech operacji zwrotu",
           "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations"
+        },
+        {
+          "name": "Shopify – bezpieczne ponawianie tworzenia zwrotu",
+          "url": "https://shopify.dev/docs/api/admin-graphql/2027-01/mutations/returnCreate"
+        },
+        {
+          "name": "Shopify – ponawianie przetwarzania zwrotu",
+          "url": "https://shopify.dev/docs/api/admin-graphql/2027-01/mutations/returnProcess"
+        },
+        {
+          "name": "Shopify – ponawianie zgłoszenia zwrotu",
+          "url": "https://shopify.dev/docs/api/admin-graphql/2027-01/mutations/returnRequest"
+        },
+        {
+          "name": "Shopify – daty udostępnienia stabilnych wersji interfejsu",
+          "url": "https://shopify.dev/docs/api/usage/versioning"
         }
       ],
       "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla aplikacji obsługujących zwroty. Ochrona operacji w Shopify nie potwierdza ochrony przed powtórnym zamówieniem etykiety u przewoźnika.",
@@ -2189,6 +2217,210 @@
       ],
       "conclusions": "Ocena dla ORLEN Paczki. Uproszczenie może obniżyć koszty obsługi mniejszych sklepów z Polski sprzedających za granicę. Nie ma potwierdzonego wpływu na nadanie lub etykietę. Waga całej przesyłki nie zastępuje masy opakowań w rozliczeniu.",
       "actions": "Obserwuj wymogi kraju docelowego. Przy ocenie progu oddziel masę opakowań według kraju i roku. Pominięcie rejestracji lub opłat na podstawie samego zwolnienia z przedstawicielstwa grozi błędnym rozliczeniem."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-allegro-xl-suus-20270101",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "area": "Platformy e-commerce PL",
+      "title": "Allegro XL SUUS kosztuje o 40 zł więcej poza Smart! i ma niższy limit wagi na palecie przemysłowej",
+      "summary": "Od 1 stycznia opłata podstawowa dla sprzedawcy wzrosła ze 119,99 do 159,99 zł zarówno z paletą, jak i bez niej. Limit na palecie przemysłowej spadł z 1000 do 750 kg. Dopłaty za wagę i rozmiar pozostały takie same.",
+      "published": "2027-01-01",
+      "event": "2027-01-01",
+      "country": "Polska",
+      "operator": "SUUS Logistics",
+      "platform": "Allegro",
+      "eventType": "Zmiana cennika i warunków",
+      "category": "Dostawy gabarytowe",
+      "tags": "Allegro XL, SUUS, paleta, Smart!",
+      "sources": [
+        {
+          "name": "Allegro – opłaty i limit dla palety przemysłowej",
+          "url": "https://help.allegro.com/pl/sell/a/wprowadzilismy-zmiany-dla-metody-allegro-xl-suus-logistics-Wva82O64wtR"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu. Sprzedawca korzystający z XL może zaniżyć koszt lub wybrać tę metodę dla przesyłki ponad limit.",
+      "actions": "Działaj teraz. Przed kolejnym nadaniem XL osoba zarządzająca sprzedażą powinna sprawdzić stawkę i blokadę palet przemysłowych powyżej 750 kg."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-strefy-stawki-20270101",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "area": "Platformy e-commerce PL",
+      "platform": "Shopify",
+      "country": "Kanada / rynki międzynarodowe, w tym Polska",
+      "operator": "",
+      "eventType": "Wdrożenie etapowe",
+      "event": "2027-01-01",
+      "title": "Shopify pozwala zastąpić stawkę dostawy według kodu pocztowego lub odległości",
+      "summary": "Od 1 stycznia interfejs programistyczny (API) w wersji 2027-01 pozwala zdefiniować strefę wokół lokalizacji lub listę kodów. Dla adresu w strefie stawki lokalne zastępują nadrzędne. Starsze wersje pomijają te strefy w odczycie i powiadomieniach. Shopify udostępnia funkcję sklepom etapami na początku 2027 r.",
+      "published": "2027-01-01",
+      "category": "Koszt dostawy",
+      "tags": "Shopify, strefy, koszyk, cennik",
+      "sources": [
+        {
+          "name": "Shopify – stawki według promienia lub kodów pocztowych",
+          "url": "https://shopify.dev/changelog/posts/zone-markets-in-the-admin-api"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ możliwy tylko w sklepach z lokalnymi stawkami uwzględniającymi tę metodę. Panel integratora może pokazywać inny koszt niż koszyk. Termin aktywacji dla poszczególnych sklepów w Polsce pozostaje niepotwierdzony.",
+      "actions": "Zaplanuj. Przed włączeniem stref porównaj dostępne metody i ceny dla adresu po każdej stronie granicy. Sprawdź obsługę nowego typu strefy MarketRegionZone."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-okna-zamowien-202701",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "area": "Platformy e-commerce PL",
+      "platform": "Shopify",
+      "country": "Kanada / rynki międzynarodowe, w tym Polska",
+      "operator": "",
+      "eventType": "Wydanie stabilne",
+      "event": "2027-01-01",
+      "title": "Shopify ujednolica granice czasowe przy pobieraniu zamówień",
+      "summary": "Zmiana opisana 4 grudnia jest od 1 stycznia dostępna w stabilnej wersji 2027-01. Wcześniej wynik zależał od rodzaju danych. Teraz czas podany bez ułamka oznacza całą sekundę. Wykluczenie jej w dwóch kolejnych pobraniach pomija zamówienia z tej sekundy.",
+      "published": "2026-12-04",
+      "category": "Zamówienia",
+      "tags": "Shopify, synchronizacja, zamówienia, nadanie",
+      "sources": [
+        {
+          "name": "Shopify – granice przedziałów czasu przy pobieraniu zamówień",
+          "url": "https://shopify.dev/changelog/posts/timestamp-whole-seconds"
+        },
+        {
+          "name": "Shopify – daty udostępnienia stabilnych wersji interfejsu",
+          "url": "https://shopify.dev/docs/api/usage/versioning"
+        },
+        {
+          "name": "Shopify – zmiany w stabilnym wydaniu 2027-01",
+          "url": "https://shopify.dev/changelog/release-notes/2027-01"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Jeśli integracja cyklicznie pobiera zamówienia według czasu, pominięte zamówienie może nie trafić do nadania. Dotyczy też polskich sklepów korzystających z tego sposobu importu.",
+      "actions": "Zaplanuj. Przed migracją sprawdź zamówienia z tej samej sekundy. Każde ma trafić do wysyłki raz. Uwzględnij początek przedziału i wyklucz jego koniec, stosując parę >= i <."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-opakowanie-202701",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "area": "Platformy e-commerce PL",
+      "platform": "Shopify",
+      "country": "Kanada / rynki międzynarodowe, w tym Polska",
+      "operator": "",
+      "eventType": "Wydanie stabilne",
+      "event": "2027-01-01",
+      "title": "Shopify dobiera opakowanie dla kilku produktów na podstawie ich wymiarów po spakowaniu",
+      "summary": "Funkcja opisana 29 września trafiła 1 stycznia do stabilnej wersji 2027-01. Aplikacja może zapisać wymiary zapakowanych sztuk. Dla kwalifikujących się zamówień Shopify wybiera najmniejsze pasujące opakowanie z zapisanych i używa go do wyceny w koszyku i przy zakupie etykiety. Przy brakach danych lub opakowania stosuje dotychczasowe zasady.",
+      "published": "2026-09-29",
+      "category": "Gabaryty i etykiety",
+      "tags": "Shopify, gabaryty, etykiety, koszt dostawy",
+      "sources": [
+        {
+          "name": "Shopify – dobór opakowania i wycena przesyłki",
+          "url": "https://shopify.dev/changelog/posts/manage-packed-product-dimensions-with-the-graphql-admin-api"
+        },
+        {
+          "name": "Shopify – zmiany w stabilnym wydaniu 2027-01",
+          "url": "https://shopify.dev/changelog/release-notes/2027-01"
+        },
+        {
+          "name": "Shopify – daty udostępnienia stabilnych wersji interfejsu",
+          "url": "https://shopify.dev/docs/api/usage/versioning"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Wpływ zależy od tego, czy moduł wyceny korzysta z tego opakowania. Nie potwierdzono automatycznego przypisania skrytki ani dostępności zakupu etykiety ORLEN Paczki w Shopify w Polsce.",
+      "actions": "Obserwuj. Przy wdrażaniu tej funkcji porównaj wymiary zaproponowane przez sklep z rzeczywistą paczką. Rozbieżność może zmienić koszt."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-poczta-zagranica-fp-20270101",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "area": "Przegląd logistyki e-commerce",
+      "title": "Poczta Polska wymaga nowych etykiet z numerem FP na paczki zagraniczne",
+      "summary": "Od 1 stycznia Poczta Polska przyjmuje zagraniczne paczki pocztowe wyłącznie z nową nalepką i numerem zaczynającym się od FP. Dotychczasowe oznaczenie CP straciło ważność. Operator ogłosił zmianę 16 grudnia, a wymaganie widnieje w Elektronicznym Nadawcy.",
+      "published": "2026-12-16",
+      "event": "2027-01-01",
+      "country": "Polska – wysyłka za granicę",
+      "operator": "Poczta Polska",
+      "platform": "Elektroniczny Nadawca",
+      "eventType": "Wejście w życie",
+      "category": "Etykiety",
+      "tags": "Poczta Polska, przesyłki zagraniczne, etykiety, FP",
+      "sources": [
+        {
+          "name": "Poczta Polska – nowe nalepki na paczki zagraniczne",
+          "url": "https://www.poczta-polska.pl/news/zmiany-w-zagranicznych-przesylkach-listowych-od-1-stycznia-2027-r/"
+        },
+        {
+          "name": "Elektroniczny Nadawca – oznaczenia FP i CP",
+          "url": "https://e-nadawca.poczta-polska.pl/"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Brak potwierdzonego wpływu na krajową usługę. Ryzyko odmowy przyjęcia dotyczy sklepów wysyłających paczki pocztowe za granicę z Polski na starych drukach.",
+      "actions": "Działaj teraz. Przed kolejną wysyłką zespół nadań powinien sprawdzić nowy wzór, numer FP i obsługę tego numeru w systemie śledzenia."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-uokik-dkk-307-2026-orlen-paczka",
+    "at": "2027-01-02T07:07:31Z",
+    "version": 1,
+    "data": {
+      "status": "Zweryfikowana",
+      "important": true,
+      "analysis": true,
+      "area": "Przegląd logistyki e-commerce",
+      "title": "UOKiK zakończył postępowanie dotyczące przejęcia kontroli nad ORLEN Paczką przez Pocztę Polską",
+      "summary": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) opublikował kartę sprawy 14 grudnia. W aktualizacji z 31 grudnia o 13:45:09 odnotował zakończenie postępowania decyzją DKK-307/2026 z tego dnia. Poczta Polska 22 grudnia informowała o umowie przedwstępnej. Karta sprawy nie podaje rozstrzygnięcia.",
+      "published": "2026-12-14",
+      "event": "2026-12-31",
+      "country": "Polska",
+      "operator": "Poczta Polska, ORLEN Paczka",
+      "platform": "",
+      "eventType": "Zmiana statusu postępowania",
+      "category": "Przejęcia",
+      "tags": "ORLEN Paczka, Poczta Polska, UOKiK",
+      "sources": [
+        {
+          "name": "UOKiK – stan postępowania i rejestr zmian dokumentu",
+          "url": "https://uokik.gov.pl/bip/poczta-polska-sa"
+        },
+        {
+          "name": "Poczta Polska – umowa przedwstępna z 22 grudnia",
+          "url": "https://media.poczta-polska.pl/releases/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Sprawa dotyczy spółki bezpośrednio. W sprawdzonych dokumentach brak potwierdzenia finalizacji transakcji, połączenia sieci punktów lub zmian w nadawaniu, etykietach i śledzeniu.",
+      "actions": "Obserwuj publikację treści decyzji i komunikaty stron. Zmiany w konfiguracji dostaw wymagają potwierdzonych zasad technicznych."
     }
   }
 ]

@@ -58,5 +58,65 @@
         }
       ]
     }
+  },
+  {
+    "kind": "obs",
+    "id": "market-ed56fb74a40c9d6f6e9c73bd25224ed2",
+    "version": 1,
+    "at": "2026-11-30T17:36:42.806Z",
+    "data": {
+      "title": "Shopify w wersji 2027-01 rozróżnia sklep stacjonarny i miejsce odbioru",
+      "summary": "W interfejsie sklepu internetowego będzie można opcjonalnie wyświetlić lokalizacje sklepów stacjonarnych, również gdy nie wydają zamówień do odbioru. Domyślnie zapytanie o dostępność nadal zwraca tylko lokalizacje oferujące odbiór. Zmianę opisano dla wersji 2027-01.",
+      "area": "Platformy e-commerce PL",
+      "published": "2026-11-27",
+      "event": "",
+      "country": "Wiele rynków",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Zapowiedź wersji",
+      "category": "Wybór punktu",
+      "tags": "Shopify, Wybór punktu",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": false,
+      "sources": [
+        {
+          "name": "Shopify",
+          "url": "https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Dotyczy autorskich witryn, które włączą nowe kryterium. Odbiór w sklepie sprzedawcy to odrębna funkcja od wyboru automatu przewoźnika. Brak potwierdzonej potrzeby zmiany wtyczki ORLEN Paczki.",
+      "actions": "Obserwuj. Przy wdrożeniu nowego kryterium pokaż opcję odbioru tylko dla lokalizacji oznaczonej jako przyjmująca takie zamówienia. Dostępność funkcji dla konkretnego polskiego sklepu nie była testowana."
+    }
+  },
+  {
+    "kind": "obs",
+    "id": "market-shopify-zwroty-202701-klucz",
+    "version": 1,
+    "at": "2026-12-29T07:06:26Z",
+    "data": {
+      "title": "Shopify pozwoli bezpiecznie ponowić żądanie zwrotu",
+      "area": "Platformy e-commerce PL",
+      "summary": "W wersji 2027-01 interfejsu GraphQL aplikacja może oznaczyć ponowienie tym samym kluczem. Po utracie odpowiedzi otrzyma poprzedni wynik, co chroni przed ponownym utworzeniem zwrotu lub zwrotem pieniędzy po raz drugi.",
+      "published": "2026-12-18",
+      "event": "",
+      "country": "Globalnie, w tym Polska",
+      "operator": "",
+      "platform": "Shopify",
+      "eventType": "Zapowiedź",
+      "category": "Zwroty",
+      "tags": "Shopify, Zwroty",
+      "status": "Zweryfikowana",
+      "important": false,
+      "analysis": true,
+      "sources": [
+        {
+          "name": "Shopify – ponawianie trzech operacji zwrotu",
+          "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations"
+        }
+      ],
+      "conclusions": "Ocena dla ORLEN Paczki. Pośrednio dla aplikacji obsługujących zwroty. Ochrona operacji w Shopify nie potwierdza ochrony przed powtórnym zamówieniem etykiety u przewoźnika.",
+      "actions": "Obserwuj. Przy przejściu na tę wersję sprawdź ponowienie po przerwaniu połączenia."
+    }
   }
 ]
